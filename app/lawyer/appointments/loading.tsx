@@ -18,7 +18,7 @@ export default function LawyerAppointmentsLoading() {
         </div>
 
         {/* Filters Section Skeleton */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-blue-500/30 backdrop-blur-xl">
+        <Card className="bg-[#151b29] border-blue-500/30">
           <CardContent className="p-6">
             <div className="flex flex-col lg:flex-row gap-4">
               <div className="flex-1">
@@ -34,7 +34,7 @@ export default function LawyerAppointmentsLoading() {
         </Card>
 
         {/* Appointments Table Skeleton */}
-        <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+        <Card className="bg-white/5 border-white/10">
           <CardContent className="p-0">
             <Table>
               <TableHeader>

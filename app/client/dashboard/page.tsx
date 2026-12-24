@@ -123,11 +123,11 @@ export default function ClientDashboardPage() {
         {/* Welcome Section */}
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Welcome, Client!</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Welcome, Client!</h1>
             <p className="text-gray-400">Your personalized legal dashboard at a glance.</p>
           </div>
           <Button
-            className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white font-semibold"
+            className="bg-[#1c2333] hover:bg-[#262f43] text-white font-semibold"
             asChild
           >
             <Link href="/client/post-case">
@@ -139,10 +139,10 @@ export default function ClientDashboardPage() {
 
         {/* Overview Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+          <Card className="bg-white/5 border-white/10">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-sm font-medium text-gray-400">Active Cases</CardTitle>
-              <Briefcase className="h-5 w-5 text-purple-400" />
+              <Briefcase className="h-5 w-5 text-[#FCD34D]" />
             </CardHeader>
             <CardContent>
               <div className="text-2xl font-bold text-white">
@@ -151,7 +151,7 @@ export default function ClientDashboardPage() {
               <p className="text-xs text-gray-500">+2 new this month</p>
             </CardContent>
           </Card>
-          <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+          <Card className="bg-white/5 border-white/10">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-sm font-medium text-gray-400">Upcoming Appointments</CardTitle>
               <Calendar className="h-5 w-5 text-blue-400" />
@@ -163,7 +163,7 @@ export default function ClientDashboardPage() {
               </p>
             </CardContent>
           </Card>
-          <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+          <Card className="bg-white/5 border-white/10">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-sm font-medium text-gray-400">Unread Messages</CardTitle>
               <MessageSquare className="h-5 w-5 text-green-400" />
@@ -173,7 +173,7 @@ export default function ClientDashboardPage() {
               <p className="text-xs text-gray-500">from Adv. Rahul Sharma</p>
             </CardContent>
           </Card>
-          <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+          <Card className="bg-white/5 border-white/10">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-sm font-medium text-gray-400">Total Spend</CardTitle>
               <DollarSign className="h-5 w-5 text-yellow-400" />
@@ -187,10 +187,10 @@ export default function ClientDashboardPage() {
 
         {/* Recent Cases & Upcoming Appointments */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+          <Card className="bg-white/5 border-white/10">
             <CardHeader className="flex flex-row items-center justify-between">
               <CardTitle className="text-white flex items-center gap-2">
-                <Briefcase className="w-5 h-5 text-purple-400" />
+                <Briefcase className="w-5 h-5 text-[#FCD34D]" />
                 Recent Cases
               </CardTitle>
               <Button variant="ghost" size="sm" asChild>
@@ -221,7 +221,7 @@ export default function ClientDashboardPage() {
             </CardContent>
           </Card>
 
-          <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+          <Card className="bg-white/5 border-white/10">
             <CardHeader className="flex flex-row items-center justify-between">
               <CardTitle className="text-white flex items-center gap-2">
                 <Calendar className="w-5 h-5 text-blue-400" />
@@ -254,7 +254,7 @@ export default function ClientDashboardPage() {
 
         {/* Quick Actions & AI Assistant */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          <Card className="bg-gradient-to-br from-green-500/10 to-teal-500/10 backdrop-blur-sm border-green-500/20">
+          <Card className="bg-[#151b29] border-green-500/20">
             <CardHeader>
               <CardTitle className="text-white flex items-center gap-2">
                 <Lightbulb className="w-5 h-5 text-green-400" />
@@ -305,7 +305,7 @@ export default function ClientDashboardPage() {
             </CardContent>
           </Card>
 
-          <Card className="bg-gradient-to-br from-blue-500/10 to-purple-500/10 backdrop-blur-sm border-blue-500/20">
+          <Card className="bg-[#151b29] border-blue-500/20">
             <CardHeader>
               <CardTitle className="text-white flex items-center gap-2">
                 <Brain className="w-5 h-5 text-blue-400" />

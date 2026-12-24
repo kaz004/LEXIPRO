@@ -92,9 +92,9 @@ export function DashboardLayout({ children }: DashboardLayoutProps) {
   const isActive = (href: string) => pathname === href || (href !== "/" && pathname.startsWith(href))
 
   return (
-    <div className="grid min-h-screen w-full lg:grid-cols-[280px_1fr] bg-gray-950 text-gray-50">
+    <div className="grid min-h-screen w-full grid-cols-[minmax(0,1fr)] lg:grid-cols-[280px_minmax(0,1fr)] bg-gray-950 text-gray-50">
       {/* Sidebar for Desktop */}
-      <div className="hidden lg:block border-r border-gray-800 bg-gray-900/50 backdrop-blur-sm">
+      <div className="hidden lg:block border-r border-gray-800 bg-gray-900/50">
         <div className="flex h-full max-h-screen flex-col gap-4 py-6">
           <div className="flex items-center justify-center px-6">
             <Link href="/" className="flex items-center gap-2 font-semibold text-2xl text-white">
@@ -108,7 +108,7 @@ export function DashboardLayout({ children }: DashboardLayoutProps) {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`flex items-center gap-3 rounded-lg px-3 py-2 transition-all hover:text-yellow-400 ${
+                  className={`flex items-center gap-3 rounded-lg px-3 py-2 transition-colors hover:text-yellow-400 ${
                     isActive(item.href) ? "bg-gray-800 text-yellow-400" : "text-gray-400"
                   }`}
                 >
@@ -122,7 +122,7 @@ export function DashboardLayout({ children }: DashboardLayoutProps) {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`flex items-center gap-3 rounded-lg px-3 py-2 transition-all hover:text-yellow-400 ${
+                  className={`flex items-center gap-3 rounded-lg px-3 py-2 transition-colors hover:text-yellow-400 ${
                     isActive(item.href) ? "bg-gray-800 text-yellow-400" : "text-gray-400"
                   }`}
                 >
@@ -138,7 +138,7 @@ export function DashboardLayout({ children }: DashboardLayoutProps) {
       {/* Main Content Area */}
       <div className="flex flex-col">
         {/* Header for Mobile and Desktop */}
-        <header className="sticky top-0 z-30 flex h-16 items-center gap-4 border-b border-gray-800 bg-gray-900/50 backdrop-blur-sm px-4 lg:px-6">
+        <header className="sticky top-0 z-30 flex h-16 items-center gap-4 border-b border-gray-800 bg-[#0B0F19] px-4 lg:px-6">
           {/* Mobile Menu Trigger */}
           <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
             <SheetTrigger asChild>
@@ -222,7 +222,7 @@ export function DashboardLayout({ children }: DashboardLayoutProps) {
                 className="rounded-full border border-gray-700 w-9 h-9 text-gray-400 hover:text-white"
               >
                 <Avatar className="h-8 w-8">
-                  <AvatarImage src={user?.avatar || "/placeholder-user.jpg"} alt="User Avatar" />
+                  <AvatarImage src={user?.avatar} alt="User Avatar" />
                   <AvatarFallback>{user?.name ? user.name.charAt(0).toUpperCase() : "U"}</AvatarFallback>
                 </Avatar>
                 <span className="sr-only">Toggle user menu</span>

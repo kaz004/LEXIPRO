@@ -156,12 +156,12 @@ export default function MessagesPage() {
         {/* Header */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Messages</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Messages</h1>
             <p className="text-gray-400">Communicate with clients and colleagues</p>
           </div>
           <Dialog open={isComposeOpen} onOpenChange={setIsComposeOpen}>
             <DialogTrigger asChild>
-              <Button className="bg-gradient-to-r from-yellow-400 to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold">
+              <Button className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold">
                 <Plus className="w-4 h-4 mr-2" />
                 Compose
               </Button>
@@ -223,7 +223,7 @@ export default function MessagesPage() {
 
         {/* Stats Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -234,7 +234,7 @@ export default function MessagesPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -245,7 +245,7 @@ export default function MessagesPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -263,7 +263,7 @@ export default function MessagesPage() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {/* Messages List */}
           <div className="lg:col-span-1">
-            <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+            <Card className="bg-[#151b29] border-yellow-400/20">
               <CardHeader>
                 <div className="flex items-center justify-between">
                   <CardTitle className="text-white">Inbox</CardTitle>
@@ -296,7 +296,7 @@ export default function MessagesPage() {
                     >
                       <div className="flex items-start space-x-3">
                         <Avatar className="w-10 h-10">
-                          <AvatarImage src={message.avatar || "/placeholder.svg"} />
+                          <AvatarImage src={message.avatar} />
                           <AvatarFallback className="bg-yellow-400 text-black font-bold text-sm">
                             {getInitials(message.sender.split(" ")[0], message.sender.split(" ")[1] || "")}
                           </AvatarFallback>
@@ -332,12 +332,12 @@ export default function MessagesPage() {
           {/* Message Detail */}
           <div className="lg:col-span-2">
             {selectedMessage ? (
-              <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+              <Card className="bg-[#151b29] border-yellow-400/20">
                 <CardHeader>
                   <div className="flex items-start justify-between">
                     <div className="flex items-center space-x-3">
                       <Avatar className="w-12 h-12">
-                        <AvatarImage src={selectedMessage.avatar || "/placeholder.svg"} />
+                        <AvatarImage src={selectedMessage.avatar} />
                         <AvatarFallback className="bg-yellow-400 text-black font-bold">
                           {getInitials(
                             selectedMessage.sender.split(" ")[0],
@@ -408,7 +408,7 @@ export default function MessagesPage() {
 
                   <div className="mt-8 pt-6 border-t border-gray-700">
                     <div className="flex items-center space-x-3 mb-4">
-                      <Button className="bg-gradient-to-r from-yellow-400 to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold">
+                      <Button className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold">
                         <Send className="w-4 h-4 mr-2" />
                         Reply
                       </Button>
@@ -428,7 +428,7 @@ export default function MessagesPage() {
                 </CardContent>
               </Card>
             ) : (
-              <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+              <Card className="bg-[#151b29] border-yellow-400/20">
                 <CardContent className="p-12 text-center">
                   <MessageSquare className="w-16 h-16 text-gray-400 mx-auto mb-4" />
                   <h3 className="text-xl font-semibold text-white mb-2">No message selected</h3>

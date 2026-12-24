@@ -141,17 +141,17 @@ Would you like me to draft specific sections or provide more detailed language f
       return `Here's my comprehensive case analysis:
 
 **Case Strengths:**
-✅ Strong documentary evidence supporting your position
-✅ Favorable precedents in similar jurisdictions
-✅ Clear timeline of events and communications
-✅ Expert witness testimony available
-✅ Opposing party's inconsistent statements
+- Strong documentary evidence supporting your position
+- Favorable precedents in similar jurisdictions
+- Clear timeline of events and communications
+- Expert witness testimony available
+- Opposing party's inconsistent statements
 
 **Potential Weaknesses:**
-⚠️ Statute of limitations concerns for some claims
-⚠️ Jurisdictional challenges may arise
-⚠️ Discovery costs could be substantial
-⚠️ Opposing counsel has strong litigation history
+- Statute of limitations concerns for some claims
+- Jurisdictional challenges may arise
+- Discovery costs could be substantial
+- Opposing counsel has strong litigation history
 
 **Strategic Recommendations:**
 1. **Settlement Consideration**: 70% chance of favorable outcome if settled
@@ -249,7 +249,7 @@ Please let me know which specific area you'd like to explore, and I'll provide d
   return (
     <DashboardLayout>
       <div className="flex flex-col h-full">
-        <Card className="flex-1 flex flex-col bg-white/5 backdrop-blur-sm border-white/10">
+        <Card className="flex-1 flex flex-col bg-white/5 border-white/10">
           <CardHeader className="border-b border-white/10">
             <CardTitle className="text-white">Lexi AI Assistant</CardTitle>
           </CardHeader>
@@ -266,7 +266,6 @@ Please let me know which specific area you'd like to explore, and I'll provide d
                   <div key={m.id} className={`flex gap-3 ${m.role === "user" ? "justify-end" : "justify-start"}`}>
                     {m.role === "assistant" && (
                       <Avatar className="h-8 w-8">
-                        <AvatarImage src="/placeholder-logo.png" alt="Lexi AI" />
                         <AvatarFallback>AI</AvatarFallback>
                       </Avatar>
                     )}
@@ -293,7 +292,6 @@ Please let me know which specific area you'd like to explore, and I'll provide d
                     </div>
                     {m.role === "user" && (
                       <Avatar className="h-8 w-8">
-                        <AvatarImage src="/placeholder-user.jpg" alt="User" />
                         <AvatarFallback>YOU</AvatarFallback>
                       </Avatar>
                     )}
@@ -314,7 +312,7 @@ Please let me know which specific area you'd like to explore, and I'll provide d
                 variant="ghost"
                 size="icon"
                 onClick={handleVoiceInput}
-                className={`text-gray-400 hover:text-white ${isListening ? "text-red-500 animate-pulse" : ""}`}
+                className={`text-gray-400 hover:text-white ${isListening ? "text-red-500" : ""}`}
                 aria-label="Voice input"
               >
                 <Mic className="h-5 w-5" />

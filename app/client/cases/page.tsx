@@ -85,7 +85,7 @@ export default function ClientCasesPage() {
       case "open":
         return "bg-green-500/20 text-green-400 border-green-500/30"
       case "completed":
-        return "bg-purple-500/20 text-purple-400 border-purple-500/30"
+        return "bg-white/10 text-[#FCD34D] border-white/10"
       case "closed":
         return "bg-gray-500/20 text-gray-400 border-gray-500/30"
       default:
@@ -119,11 +119,11 @@ export default function ClientCasesPage() {
         {/* Header */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">My Cases</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">My Cases</h1>
             <p className="text-gray-400">Track your posted cases and legal matters</p>
           </div>
           <Button
-            className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+            className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
             asChild
           >
             <Link href="/post-case">
@@ -135,7 +135,7 @@ export default function ClientCasesPage() {
 
         {/* Stats Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/20">
+          <Card className="bg-[#151b29] border-[#FCD34D]/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -146,7 +146,7 @@ export default function ClientCasesPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/20">
+          <Card className="bg-[#151b29] border-[#FCD34D]/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -157,7 +157,7 @@ export default function ClientCasesPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/20">
+          <Card className="bg-[#151b29] border-[#FCD34D]/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -168,21 +168,21 @@ export default function ClientCasesPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/20">
+          <Card className="bg-[#151b29] border-[#FCD34D]/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
                   <p className="text-gray-400 text-sm">Completed</p>
                   <p className="text-3xl font-bold text-white">{stats.completedCases}</p>
                 </div>
-                <CheckCircle className="w-8 h-8 text-purple-400" />
+                <CheckCircle className="w-8 h-8 text-[#FCD34D]" />
               </div>
             </CardContent>
           </Card>
         </div>
 
         {/* Search and Filters */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/20">
+        <Card className="bg-[#151b29] border-[#FCD34D]/20">
           <CardContent className="p-6">
             <div className="flex flex-col sm:flex-row gap-4">
               <div className="flex-1">
@@ -209,11 +209,11 @@ export default function ClientCasesPage() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.3, delay: index * 0.1 }}
             >
-              <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/20 hover:border-[#FCD34D]/40 transition-all duration-300">
+              <Card className="bg-[#151b29] border-[#FCD34D]/20 hover:border-[#FCD34D]/40 transition-colors duration-300">
                 <CardContent className="p-6">
-                  <div className="flex items-start justify-between">
+                  <div className="flex flex-col items-start justify-between gap-4 md:flex-row">
                     <div className="flex-1">
-                      <div className="flex items-center gap-3 mb-2">
+                      <div className="flex flex-wrap items-center gap-3 mb-2">
                         <h4 className="text-lg font-semibold text-white">{case_item.title}</h4>
                         <Badge className={getStatusColor(case_item.status)}>{case_item.status.replace("-", " ")}</Badge>
                         <Badge className={getPriorityColor(case_item.priority)}>{case_item.priority} priority</Badge>
@@ -221,7 +221,7 @@ export default function ClientCasesPage() {
                       <p className="text-gray-400 mb-3">Category: {case_item.category}</p>
                       {case_item.lawyer && <p className="text-[#FCD34D] mb-3">Assigned to: {case_item.lawyer}</p>}
                       <p className="text-gray-300 mb-4">{case_item.description}</p>
-                      <div className="flex items-center gap-6 text-sm text-gray-400">
+                      <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-gray-400">
                         <div className="flex items-center gap-1">
                           <DollarSign className="w-4 h-4" />
                           <span>{case_item.budget}</span>
@@ -236,7 +236,7 @@ export default function ClientCasesPage() {
                         </div>
                       </div>
                     </div>
-                    <div className="flex gap-2">
+                    <div className="flex flex-wrap gap-2">
                       {case_item.status === "open" && (
                         <Button
                           variant="outline"
@@ -262,7 +262,7 @@ export default function ClientCasesPage() {
         </div>
 
         {filteredCases.length === 0 && (
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/20">
+          <Card className="bg-[#151b29] border-[#FCD34D]/20">
             <CardContent className="p-12 text-center">
               <FolderOpen className="w-16 h-16 text-gray-400 mx-auto mb-4" />
               <h3 className="text-xl font-semibold text-white mb-2">No cases found</h3>
@@ -272,7 +272,7 @@ export default function ClientCasesPage() {
                   : "Post your first case to get started with legal assistance"}
               </p>
               <Button
-                className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+                className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
                 asChild
               >
                 <Link href="/post-case">

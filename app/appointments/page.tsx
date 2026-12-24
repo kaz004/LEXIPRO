@@ -205,7 +205,7 @@ export default function AppointmentsPage() {
       case "scheduled":
         return "bg-blue-500/20 text-blue-400 border-blue-500/30"
       case "completed":
-        return "bg-purple-500/20 text-purple-400 border-purple-500/30"
+        return "bg-white/10 text-[#FCD34D] border-white/10"
       case "cancelled":
         return "bg-red-500/20 text-red-400 border-red-500/30"
       default:
@@ -239,12 +239,12 @@ export default function AppointmentsPage() {
         {/* Header */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Appointments</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Appointments</h1>
             <p className="text-gray-400">Manage client appointments and consultations</p>
           </div>
           <Dialog open={isBookDialogOpen} onOpenChange={setIsBookDialogOpen}>
             <DialogTrigger asChild>
-              <Button className="bg-gradient-to-r from-yellow-400 to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold">
+              <Button className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold">
                 <Plus className="w-4 h-4 mr-2" />
                 Book Appointment
               </Button>
@@ -359,7 +359,7 @@ export default function AppointmentsPage() {
 
         {/* Stats Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -370,7 +370,7 @@ export default function AppointmentsPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -381,7 +381,7 @@ export default function AppointmentsPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -392,21 +392,21 @@ export default function AppointmentsPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
                   <p className="text-gray-400 text-sm">Revenue</p>
                   <p className="text-3xl font-bold text-white">{formatCurrency(totalRevenue)}</p>
                 </div>
-                <User className="w-8 h-8 text-purple-400" />
+                <User className="w-8 h-8 text-[#FCD34D]" />
               </div>
             </CardContent>
           </Card>
         </div>
 
         {/* Filters */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+        <Card className="bg-[#151b29] border-yellow-400/20">
           <CardContent className="p-6">
             <div className="flex flex-col sm:flex-row gap-4">
               <div className="flex-1">
@@ -456,7 +456,7 @@ export default function AppointmentsPage() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.3 }}
             >
-              <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20 hover:border-yellow-400/40 transition-all duration-300">
+              <Card className="bg-[#151b29] border-yellow-400/20 hover:border-yellow-400/40 transition-colors duration-300">
                 <CardContent className="p-6">
                   <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
                     <div className="flex-1">
@@ -526,7 +526,7 @@ export default function AppointmentsPage() {
                         <Button
                           size="sm"
                           onClick={() => handleStatusChange(appointment.id, "completed")}
-                          className="bg-purple-500 hover:bg-purple-600 text-white"
+                          className="bg-[#262f43] hover:bg-[#262f43] text-white"
                         >
                           <CheckCircle className="w-4 h-4 mr-2" />
                           Complete
@@ -569,7 +569,7 @@ export default function AppointmentsPage() {
         </div>
 
         {filteredAppointments.length === 0 && (
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-12 text-center">
               <Calendar className="w-16 h-16 text-gray-400 mx-auto mb-4" />
               <h3 className="text-xl font-semibold text-white mb-2">No appointments found</h3>
@@ -580,7 +580,7 @@ export default function AppointmentsPage() {
               </p>
               <Button
                 onClick={() => setIsBookDialogOpen(true)}
-                className="bg-gradient-to-r from-yellow-400 to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+                className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
               >
                 <Plus className="w-4 h-4 mr-2" />
                 Book Appointment

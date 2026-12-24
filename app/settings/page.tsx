@@ -68,12 +68,12 @@ export default function SettingsPage() {
         {/* Header */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Settings</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Settings</h1>
             <p className="text-gray-400">Manage your account and application preferences</p>
           </div>
           <Button
             onClick={handleSave}
-            className="bg-gradient-to-r from-yellow-400 to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+            className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
           >
             Save Changes
           </Button>
@@ -115,7 +115,7 @@ export default function SettingsPage() {
 
           {/* Profile Settings */}
           <TabsContent value="profile" className="space-y-6">
-            <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+            <Card className="bg-[#151b29] border-yellow-400/20">
               <CardHeader>
                 <CardTitle className="text-white flex items-center gap-2">
                   <User className="w-5 h-5 text-yellow-400" />
@@ -191,7 +191,7 @@ export default function SettingsPage() {
 
           {/* Notification Settings */}
           <TabsContent value="notifications" className="space-y-6">
-            <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+            <Card className="bg-[#151b29] border-yellow-400/20">
               <CardHeader>
                 <CardTitle className="text-white flex items-center gap-2">
                   <Bell className="w-5 h-5 text-yellow-400" />
@@ -270,7 +270,7 @@ export default function SettingsPage() {
 
           {/* Security Settings */}
           <TabsContent value="security" className="space-y-6">
-            <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+            <Card className="bg-[#151b29] border-yellow-400/20">
               <CardHeader>
                 <CardTitle className="text-white flex items-center gap-2">
                   <Shield className="w-5 h-5 text-yellow-400" />
@@ -381,7 +381,7 @@ export default function SettingsPage() {
 
           {/* Appearance Settings */}
           <TabsContent value="appearance" className="space-y-6">
-            <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+            <Card className="bg-[#151b29] border-yellow-400/20">
               <CardHeader>
                 <CardTitle className="text-white flex items-center gap-2">
                   <Palette className="w-5 h-5 text-yellow-400" />
@@ -457,7 +457,7 @@ export default function SettingsPage() {
 
           {/* Billing Settings */}
           <TabsContent value="billing" className="space-y-6">
-            <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+            <Card className="bg-[#151b29] border-yellow-400/20">
               <CardHeader>
                 <CardTitle className="text-white flex items-center gap-2">
                   <CreditCard className="w-5 h-5 text-yellow-400" />
@@ -523,7 +523,7 @@ export default function SettingsPage() {
 
           {/* API Settings */}
           <TabsContent value="api" className="space-y-6">
-            <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+            <Card className="bg-[#151b29] border-yellow-400/20">
               <CardHeader>
                 <CardTitle className="text-white flex items-center gap-2">
                   <Database className="w-5 h-5 text-yellow-400" />

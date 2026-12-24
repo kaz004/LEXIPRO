@@ -201,7 +201,7 @@ export default function ClientsPage() {
       case "business":
         return "bg-blue-500/20 text-blue-400 border-blue-500/30"
       case "individual":
-        return "bg-purple-500/20 text-purple-400 border-purple-500/30"
+        return "bg-white/10 text-[#FCD34D] border-white/10"
       case "organization":
         return "bg-orange-500/20 text-orange-400 border-orange-500/30"
       default:
@@ -220,12 +220,12 @@ export default function ClientsPage() {
         {/* Header */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Client Management</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Client Management</h1>
             <p className="text-gray-400">Manage your clients and track relationships</p>
           </div>
           <Dialog open={isAddDialogOpen} onOpenChange={setIsAddDialogOpen}>
             <DialogTrigger asChild>
-              <Button className="bg-gradient-to-r from-yellow-400 to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold">
+              <Button className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold">
                 <Plus className="w-4 h-4 mr-2" />
                 Add Client
               </Button>
@@ -341,7 +341,7 @@ export default function ClientsPage() {
 
         {/* Stats Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -352,7 +352,7 @@ export default function ClientsPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -363,7 +363,7 @@ export default function ClientsPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -374,7 +374,7 @@ export default function ClientsPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -388,7 +388,7 @@ export default function ClientsPage() {
         </div>
 
         {/* Filters */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+        <Card className="bg-[#151b29] border-yellow-400/20">
           <CardContent className="p-6">
             <div className="flex flex-col sm:flex-row gap-4">
               <div className="flex-1">
@@ -437,12 +437,12 @@ export default function ClientsPage() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.3 }}
             >
-              <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20 hover:border-yellow-400/40 transition-all duration-300">
+              <Card className="bg-[#151b29] border-yellow-400/20 hover:border-yellow-400/40 transition-colors duration-300">
                 <CardContent className="p-6">
                   <div className="flex items-start justify-between mb-4">
                     <div className="flex items-center space-x-3">
                       <Avatar className="w-12 h-12">
-                        <AvatarImage src={client.avatar || "/placeholder.svg"} />
+                        <AvatarImage src={client.avatar} />
                         <AvatarFallback className="bg-yellow-400 text-black font-bold">
                           {getInitials(client.name.split(" ")[0], client.name.split(" ")[1] || "")}
                         </AvatarFallback>
@@ -528,7 +528,7 @@ export default function ClientsPage() {
         </div>
 
         {filteredClients.length === 0 && (
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-12 text-center">
               <Users className="w-16 h-16 text-gray-400 mx-auto mb-4" />
               <h3 className="text-xl font-semibold text-white mb-2">No clients found</h3>
@@ -539,7 +539,7 @@ export default function ClientsPage() {
               </p>
               <Button
                 onClick={() => setIsAddDialogOpen(true)}
-                className="bg-gradient-to-r from-yellow-400 to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+                className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
               >
                 <Plus className="w-4 h-4 mr-2" />
                 Add Client

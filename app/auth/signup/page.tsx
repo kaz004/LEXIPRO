@@ -213,15 +213,15 @@ export default function SignupPage() {
         transition={{ duration: 0.6 }}
         className="w-full max-w-2xl relative z-10"
       >
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 backdrop-blur-xl border-[#FCD34D]/20 shadow-2xl">
+        <Card className="bg-[#151b29] border-[#FCD34D]/20 shadow-2xl">
           <CardHeader className="text-center pb-8 pt-8">
             <div className="flex justify-center mb-6">
               <Link href="/" className="flex items-center space-x-3">
-                <div className="w-12 h-12 bg-gradient-to-r from-[#FCD34D] to-yellow-600 rounded-xl flex items-center justify-center shadow-lg">
+                <div className="w-12 h-12 bg-[#FCD34D] rounded-xl flex items-center justify-center shadow-lg">
                   <Scale className="w-7 h-7 text-black" />
                 </div>
                 <div className="flex flex-col">
-                  <span className="text-2xl font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
+                  <span className="text-2xl font-bold text-[#f1eee6]">
                     LexiPro
                   </span>
                   <span className="text-xs text-[#FCD34D] font-medium -mt-1">Legal OS</span>
@@ -244,7 +244,7 @@ export default function SignupPage() {
                   {Array.from({ length: totalSteps }, (_, i) => (
                     <div key={i} className="flex items-center">
                       <div
-                        className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold transition-all duration-300 ${
+                        className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold transition-colors duration-300 ${
                           currentStep > i + 1
                             ? "bg-[#FCD34D] text-black"
                             : currentStep === i + 1
@@ -256,7 +256,7 @@ export default function SignupPage() {
                       </div>
                       {i < totalSteps - 1 && (
                         <div
-                          className={`w-8 h-0.5 mx-1 transition-all duration-300 ${
+                          className={`w-8 h-0.5 mx-1 transition-colors duration-300 ${
                             currentStep > i + 1 ? "bg-[#FCD34D]" : "bg-gray-600"
                           }`}
                         />
@@ -293,7 +293,7 @@ export default function SignupPage() {
                   <Label className="text-white font-medium text-lg">I am a...</Label>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       <Card
-                        className={`cursor-pointer transition-all duration-300 ${
+                        className={`cursor-pointer transition-colors duration-300 ${
                           formData.userType === "client"
                             ? "border-[#FCD34D] bg-[#FCD34D]/10"
                             : "border-gray-700 hover:border-[#FCD34D]/50"
@@ -308,7 +308,7 @@ export default function SignupPage() {
                       </Card>
 
                       <Card
-                        className={`cursor-pointer transition-all duration-300 ${
+                        className={`cursor-pointer transition-colors duration-300 ${
                           formData.userType === "lawyer"
                             ? "border-[#FCD34D] bg-[#FCD34D]/10"
                             : "border-gray-700 hover:border-[#FCD34D]/50"
@@ -468,7 +468,7 @@ export default function SignupPage() {
                           </div>
                           <div className="w-full bg-gray-700 rounded-full h-2">
                             <div
-                              className={`h-2 rounded-full transition-all duration-300 ${passwordStrength.color}`}
+                              className={`h-2 rounded-full transition-colors duration-300 ${passwordStrength.color}`}
                               style={{ width: `${passwordStrength.strength}%` }}
                             />
                           </div>
@@ -729,7 +729,7 @@ export default function SignupPage() {
                 <Button
                   type="button"
                   onClick={nextStep}
-                  className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+                  className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
                 >
                   Next Step
                   <ArrowRight className="w-4 h-4 ml-2" />
@@ -739,7 +739,7 @@ export default function SignupPage() {
                   type="button"
                   onClick={handleSubmit}
                   disabled={isLoading}
-                  className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold disabled:opacity-50"
+                  className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold disabled:opacity-50"
                 >
                   {isLoading ? "Creating Account..." : "Create Account"}
                   {!isLoading && <CheckCircle className="w-4 h-4 ml-2" />}

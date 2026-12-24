@@ -23,7 +23,7 @@ export default function LawyerDocumentGeneratorLoading() {
         </div>
 
         {/* Filters Section Skeleton */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-purple-500/30 backdrop-blur-xl">
+        <Card className="bg-[#151b29] border-white/10">
           <CardContent className="p-6">
             <div className="flex flex-col lg:flex-row gap-4">
               <div className="flex-1">
@@ -41,7 +41,7 @@ export default function LawyerDocumentGeneratorLoading() {
         {/* Document List Skeletons */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {[...Array(6)].map((_, index) => (
-            <Card key={index} className="bg-white/5 backdrop-blur-sm border-white/10">
+            <Card key={index} className="bg-white/5 border-white/10">
               <CardHeader className="flex flex-row items-center justify-between">
                 <Skeleton className="h-6 w-3/4" />
                 <Skeleton className="h-8 w-8 rounded-full" />

@@ -6,7 +6,7 @@ export default function VirtualCourtroomPage() {
   return (
     <DashboardLayout userType="client">
       <div className="flex flex-col items-center justify-center h-full text-center">
-        <Card className="bg-white/5 backdrop-blur-sm border-white/10 p-8 max-w-md">
+        <Card className="bg-white/5 border-white/10 p-8 max-w-md">
           <CardHeader>
             <CardTitle className="text-2xl font-bold text-white flex items-center justify-center gap-2">
               <Gavel className="w-6 h-6" />

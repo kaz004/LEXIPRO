@@ -84,7 +84,7 @@ const mockLawyers: Lawyer[] = [
     successRate: 94,
     casesWon: 156,
     verified: true,
-    avatar: "/placeholder.svg?height=100&width=100",
+    avatar: "",
     bio: "Experienced corporate lawyer with expertise in mergers, acquisitions, and securities law.",
     availability: "available",
   },
@@ -103,7 +103,7 @@ const mockLawyers: Lawyer[] = [
     successRate: 91,
     casesWon: 134,
     verified: true,
-    avatar: "/placeholder.svg?height=100&width=100",
+    avatar: "",
     bio: "Criminal defense attorney with a strong track record in high-profile cases.",
     availability: "available",
   },
@@ -122,7 +122,7 @@ const mockLawyers: Lawyer[] = [
     successRate: 97,
     casesWon: 203,
     verified: true,
-    avatar: "/placeholder.svg?height=100&width=100",
+    avatar: "",
     bio: "Intellectual property specialist with extensive experience in tech and patent law.",
     availability: "busy",
   },
@@ -260,14 +260,14 @@ export default function MarketplacePage() {
       transition={{ duration: 0.5, delay: index * 0.1 }}
       whileHover={{ scale: 1.02 }}
     >
-      <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl hover:border-[#FCD34D]/60 transition-all duration-300 h-full shadow-2xl">
+      <Card className="bg-[#151b29] border-[#FCD34D]/30 hover:border-[#FCD34D]/60 transition-colors duration-300 h-full shadow-2xl">
         <CardHeader className="pb-4">
           <div className="flex items-start justify-between">
             <div className="flex items-center space-x-4">
               <div className="relative">
                 <Avatar className="w-16 h-16 ring-2 ring-[#FCD34D]/30">
-                  <AvatarImage src={lawyer.avatar || "/placeholder.svg"} />
-                  <AvatarFallback className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 text-black font-bold">
+                  <AvatarImage src={lawyer.avatar} />
+                  <AvatarFallback className="bg-[#FCD34D] text-black font-bold">
                     {lawyer.name
                       .split(" ")
                       .map((n) => n[0])
@@ -358,7 +358,7 @@ export default function MarketplacePage() {
 
           <div className="flex gap-2 pt-4">
             <Button
-              className="flex-1 bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+              className="flex-1 bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
               asChild
             >
               <Link href={user ? `/${user.type}/lawyer/${lawyer.id}` : `/auth/login`}>
@@ -388,7 +388,7 @@ export default function MarketplacePage() {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, delay: index * 0.1 }}
     >
-      <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl hover:border-[#FCD34D]/60 transition-all duration-300 shadow-2xl">
+      <Card className="bg-[#151b29] border-[#FCD34D]/30 hover:border-[#FCD34D]/60 transition-colors duration-300 shadow-2xl">
         <CardContent className="p-8">
           <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
             <div className="flex-1">
@@ -454,7 +454,7 @@ export default function MarketplacePage() {
                     Share
                   </Button>
                   <Button
-                    className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+                    className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
                     asChild
                   >
                     <Link href={user?.type === "lawyer" ? `/lawyer/case/${case_item.id}/bid` : `/auth/login`}>
@@ -472,15 +472,15 @@ export default function MarketplacePage() {
   )
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-[#0B0F19] via-gray-900 to-black text-white">
+    <div className="min-h-screen bg-[#0B0F19] text-white">
       <Navbar />
 
       <div className="pt-20">
         {/* Hero Section */}
-        <section className="py-16 px-6 lg:px-8 bg-gradient-to-br from-[#0B0F19] via-gray-900/50 to-black/50 backdrop-blur-sm">
+        <section className="py-16 px-6 lg:px-8 bg-[#0B0F19]">
           <div className="max-w-7xl mx-auto text-center">
             <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
-              <h1 className="text-4xl sm:text-6xl font-bold mb-6 bg-gradient-to-r from-white via-[#FCD34D] to-yellow-600 bg-clip-text text-transparent">
+              <h1 className="font-serif text-4xl mb-6 text-[#f1eee6]">
                 Legal Marketplace
               </h1>
               <p className="text-xl text-gray-300 mb-8 max-w-3xl mx-auto">
@@ -498,17 +498,17 @@ export default function MarketplacePage() {
                   onValueChange={(value) => setActiveTab(value as "lawyers" | "cases")}
                   className="w-full max-w-md"
                 >
-                  <TabsList className="grid w-full grid-cols-2 bg-gray-800/50 backdrop-blur-sm border border-[#FCD34D]/20">
+                  <TabsList className="grid w-full grid-cols-2 bg-gray-800/50 border border-[#FCD34D]/20">
                     <TabsTrigger
                       value="lawyers"
-                      className="data-[state=active]:bg-gradient-to-r data-[state=active]:from-[#FCD34D] data-[state=active]:to-yellow-600 data-[state=active]:text-black font-semibold"
+                      className="data-[state=active]:bg-[#FCD34D] data-[state=active]:text-black font-semibold"
                     >
                       <Users className="w-5 h-5 mr-2" />
                       Find Lawyers
                     </TabsTrigger>
                     <TabsTrigger
                       value="cases"
-                      className="data-[state=active]:bg-gradient-to-r data-[state=active]:from-[#FCD34D] data-[state=active]:to-yellow-600 data-[state=active]:text-black font-semibold"
+                      className="data-[state=active]:bg-[#FCD34D] data-[state=active]:text-black font-semibold"
                     >
                       <Briefcase className="w-5 h-5 mr-2" />
                       Browse Cases
@@ -521,7 +521,7 @@ export default function MarketplacePage() {
         </section>
 
         {/* Filters Section */}
-        <section className="py-8 px-6 lg:px-8 border-b border-[#FCD34D]/20 bg-black/20 backdrop-blur-sm">
+        <section className="py-8 px-6 lg:px-8 border-b border-[#FCD34D]/20 bg-black/20">
           <div className="max-w-7xl mx-auto">
             <div className="flex flex-col lg:flex-row gap-4">
               <div className="flex-1">
@@ -535,7 +535,7 @@ export default function MarketplacePage() {
                     }
                     value={searchTerm}
                     onChange={(e) => setSearchTerm(e.target.value)}
-                    className="pl-12 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white placeholder:text-gray-400 backdrop-blur-sm"
+                    className="pl-12 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white placeholder:text-gray-400"
                   />
                 </div>
               </div>
@@ -543,11 +543,11 @@ export default function MarketplacePage() {
               {activeTab === "lawyers" && (
                 <>
                   <Select value={selectedSpecialization} onValueChange={setSelectedSpecialization}>
-                    <SelectTrigger className="w-full lg:w-64 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white backdrop-blur-sm">
+                    <SelectTrigger className="w-full lg:w-64 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white">
                       <Filter className="w-4 h-4 mr-2" />
                       <SelectValue placeholder="Specialization" />
                     </SelectTrigger>
-                    <SelectContent className="bg-gray-800 border-[#FCD34D]/20 backdrop-blur-xl">
+                    <SelectContent className="bg-gray-800 border-[#FCD34D]/20">
                       <SelectItem value="all">All Specializations</SelectItem>
                       {specializations.map((spec) => (
                         <SelectItem key={spec} value={spec}>
@@ -558,11 +558,11 @@ export default function MarketplacePage() {
                   </Select>
 
                   <Select value={selectedLocation} onValueChange={setSelectedLocation}>
-                    <SelectTrigger className="w-full lg:w-64 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white backdrop-blur-sm">
+                    <SelectTrigger className="w-full lg:w-64 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white">
                       <MapPin className="w-4 h-4 mr-2" />
                       <SelectValue placeholder="Location" />
                     </SelectTrigger>
-                    <SelectContent className="bg-gray-800 border-[#FCD34D]/20 backdrop-blur-xl">
+                    <SelectContent className="bg-gray-800 border-[#FCD34D]/20">
                       <SelectItem value="all">All Locations</SelectItem>
                       {locations.map((location) => (
                         <SelectItem key={location} value={location}>
@@ -573,11 +573,11 @@ export default function MarketplacePage() {
                   </Select>
 
                   <Select value={sortBy} onValueChange={setSortBy}>
-                    <SelectTrigger className="w-full lg:w-48 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white backdrop-blur-sm">
+                    <SelectTrigger className="w-full lg:w-48 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white">
                       <SortAsc className="w-4 h-4 mr-2" />
                       <SelectValue placeholder="Sort by" />
                     </SelectTrigger>
-                    <SelectContent className="bg-gray-800 border-[#FCD34D]/20 backdrop-blur-xl">
+                    <SelectContent className="bg-gray-800 border-[#FCD34D]/20">
                       <SelectItem value="rating">Highest Rated</SelectItem>
                       <SelectItem value="experience">Most Experienced</SelectItem>
                       <SelectItem value="rate">Lowest Rate</SelectItem>
@@ -610,7 +610,7 @@ export default function MarketplacePage() {
             {/* Empty State */}
             {((activeTab === "lawyers" && filteredLawyers.length === 0) ||
               (activeTab === "cases" && filteredCases.length === 0)) && (
-              <Card className="bg-gradient-to-br from-gray-900/50 to-black/50 border-[#FCD34D]/20 backdrop-blur-sm">
+              <Card className="bg-[#151b29] border-[#FCD34D]/20">
                 <CardContent className="p-12 text-center">
                   {activeTab === "lawyers" ? (
                     <Users className="w-16 h-16 text-gray-400 mx-auto mb-4" />
@@ -627,7 +627,7 @@ export default function MarketplacePage() {
                       setSelectedSpecialization("all")
                       setSelectedLocation("all")
                     }}
-                    className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+                    className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
                   >
                     Clear Filters
                   </Button>
@@ -638,7 +638,7 @@ export default function MarketplacePage() {
         </section>
 
         {/* CTA Section */}
-        <section className="py-16 px-6 lg:px-8 bg-gradient-to-br from-[#FCD34D]/10 via-amber-600/10 to-yellow-500/10 backdrop-blur-sm">
+        <section className="py-16 px-6 lg:px-8 bg-[#151b29]">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-3xl font-bold text-white mb-6">
               {!user ? "Join LexiPro Today" : user.type === "client" ? "Need Legal Help?" : "Grow Your Practice"}
@@ -655,7 +655,7 @@ export default function MarketplacePage() {
                 <>
                   <Button
                     size="lg"
-                    className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-bold px-8 py-4"
+                    className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-bold px-8 py-4"
                     asChild
                   >
                     <Link href="/auth/signup?type=client">Join as Client</Link>
@@ -672,7 +672,7 @@ export default function MarketplacePage() {
               ) : user.type === "client" ? (
                 <Button
                   size="lg"
-                  className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-bold px-8 py-4"
+                  className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-bold px-8 py-4"
                   asChild
                 >
                   <Link href="/client/post-case">
@@ -683,7 +683,7 @@ export default function MarketplacePage() {
               ) : (
                 <Button
                   size="lg"
-                  className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-bold px-8 py-4"
+                  className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-bold px-8 py-4"
                   asChild
                 >
                   <Link href="/lawyer/cases">

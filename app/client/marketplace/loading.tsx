@@ -17,7 +17,7 @@ export default function ClientMarketplaceLoading() {
         </div>
 
         {/* Filters Section Skeleton */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl">
+        <Card className="bg-[#151b29] border-[#FCD34D]/30">
           <CardContent className="p-6">
             <div className="flex flex-col lg:flex-row gap-4">
               <div className="flex-1">
@@ -38,7 +38,7 @@ export default function ClientMarketplaceLoading() {
           {[...Array(3)].map((_, index) => (
             <Card
               key={index}
-              className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl"
+              className="bg-[#151b29] border-[#FCD34D]/30"
             >
               <CardContent className="p-8">
                 <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-6">

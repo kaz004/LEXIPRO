@@ -236,12 +236,12 @@ export default function CasesPage() {
         {/* Header */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Case Management</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Case Management</h1>
             <p className="text-gray-400">Track and manage your legal cases and bids</p>
           </div>
           <Dialog open={isAddDialogOpen} onOpenChange={setIsAddDialogOpen}>
             <DialogTrigger asChild>
-              <Button className="bg-gradient-to-r from-yellow-400 to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold">
+              <Button className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold">
                 <Plus className="w-4 h-4 mr-2" />
                 New Case
               </Button>
@@ -363,7 +363,7 @@ export default function CasesPage() {
 
         {/* Stats Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -374,7 +374,7 @@ export default function CasesPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -385,7 +385,7 @@ export default function CasesPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -396,14 +396,14 @@ export default function CasesPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
                   <p className="text-gray-400 text-sm">Pending Bids</p>
                   <p className="text-3xl font-bold text-white">{pendingBids}</p>
                 </div>
-                <Gavel className="w-8 h-8 text-purple-400" />
+                <Gavel className="w-8 h-8 text-[#FCD34D]" />
               </div>
             </CardContent>
           </Card>
@@ -422,7 +422,7 @@ export default function CasesPage() {
 
           <TabsContent value="my-cases" className="space-y-6">
             {/* Filters */}
-            <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+            <Card className="bg-[#151b29] border-yellow-400/20">
               <CardContent className="p-6">
                 <div className="flex flex-col sm:flex-row gap-4">
                   <div className="flex-1">
@@ -474,7 +474,7 @@ export default function CasesPage() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3 }}
                 >
-                  <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20 hover:border-yellow-400/40 transition-all duration-300 h-full">
+                  <Card className="bg-[#151b29] border-yellow-400/20 hover:border-yellow-400/40 transition-colors duration-300 h-full">
                     <CardContent className="p-6">
                       <div className="flex items-start justify-between mb-4">
                         <div className="flex-1">
@@ -567,7 +567,7 @@ export default function CasesPage() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3 }}
                 >
-                  <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20 hover:border-yellow-400/40 transition-all duration-300">
+                  <Card className="bg-[#151b29] border-yellow-400/20 hover:border-yellow-400/40 transition-colors duration-300">
                     <CardContent className="p-6">
                       <div className="flex items-start justify-between mb-4">
                         <div className="flex-1">
@@ -634,7 +634,7 @@ export default function CasesPage() {
             </div>
 
             {bids.length === 0 && (
-              <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+              <Card className="bg-[#151b29] border-yellow-400/20">
                 <CardContent className="p-12 text-center">
                   <Gavel className="w-16 h-16 text-gray-400 mx-auto mb-4" />
                   <h3 className="text-xl font-semibold text-white mb-2">No bids received</h3>
@@ -646,7 +646,7 @@ export default function CasesPage() {
         </Tabs>
 
         {filteredCases.length === 0 && activeTab === "my-cases" && (
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardContent className="p-12 text-center">
               <FolderOpen className="w-16 h-16 text-gray-400 mx-auto mb-4" />
               <h3 className="text-xl font-semibold text-white mb-2">No cases found</h3>
@@ -657,7 +657,7 @@ export default function CasesPage() {
               </p>
               <Button
                 onClick={() => setIsAddDialogOpen(true)}
-                className="bg-gradient-to-r from-yellow-400 to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+                className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
               >
                 <Plus className="w-4 h-4 mr-2" />
                 New Case
