@@ -10,6 +10,7 @@ import { Send, Bot, FileText, Search, Scale, Lightbulb, Mic, Volume2, Loader2 } 
 import { useAuth } from "@/lib/auth-context"
 import { DashboardLayout } from "@/components/dashboard-layout"
 import { useChat } from "@ai-sdk/react"
+import { toast } from "@/hooks/use-toast"
 
 interface Message {
   id: string
@@ -22,7 +23,9 @@ interface Message {
 export default function LawyerAIAssistant() {
   const { user } = useAuth()
   const { messages, input, handleInputChange, handleSubmit, isLoading, append } = useChat({
-    api: "/api/chat", // This would be your API route for AI chat
+    api: "/api/chat",
+    onError: (error) =>
+      toast({ title: "The assistant could not reply", description: error.message, variant: "destructive" }),
   })
   const [isListening, setIsListening] = useState(false)
   const [isSpeaking, setIsSpeaking] = useState(false)
