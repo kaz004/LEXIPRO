@@ -62,19 +62,19 @@ export default function ClientPostCasePage() {
       <div className="space-y-8">
         {/* Header */}
         <div className="flex items-center gap-4">
-          <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl flex items-center justify-center">
+          <div className="w-12 h-12 bg-[#1c2333] rounded-xl flex items-center justify-center">
             <Gavel className="w-6 h-6 text-white" />
           </div>
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Post a New Case</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Post a New Case</h1>
             <p className="text-gray-400">Describe your legal needs and get bids from qualified lawyers</p>
           </div>
         </div>
 
-        <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+        <Card className="bg-white/5 border-white/10">
           <CardHeader>
             <CardTitle className="text-white flex items-center gap-2">
-              <FileText className="w-5 h-5 text-purple-400" />
+              <FileText className="w-5 h-5 text-[#FCD34D]" />
               Case Details
             </CardTitle>
           </CardHeader>
@@ -185,7 +185,7 @@ export default function ClientPostCasePage() {
               <Button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white font-semibold"
+                className="w-full bg-[#1c2333] hover:bg-[#262f43] text-white font-semibold"
               >
                 {isSubmitting ? (
                   <div className="flex items-center gap-2">
@@ -204,7 +204,7 @@ export default function ClientPostCasePage() {
         </Card>
 
         {/* Tips for Posting a Case */}
-        <Card className="bg-gradient-to-br from-blue-500/10 to-purple-500/10 backdrop-blur-sm border-blue-500/20">
+        <Card className="bg-[#151b29] border-blue-500/20">
           <CardHeader>
             <CardTitle className="text-white flex items-center gap-2">
               <Lightbulb className="w-5 h-5 text-blue-400" />

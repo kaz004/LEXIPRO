@@ -55,7 +55,7 @@ export default function AnalyticsPage() {
       change: "-5.3%",
       trend: "down",
       icon: Clock,
-      color: "text-purple-400",
+      color: "text-[#FCD34D]",
     },
   ]
 
@@ -72,7 +72,7 @@ export default function AnalyticsPage() {
     { type: "Contract Law", count: 45, percentage: 35, color: "bg-blue-500" },
     { type: "Employment Law", count: 32, percentage: 25, color: "bg-green-500" },
     { type: "Real Estate", count: 25, percentage: 20, color: "bg-yellow-500" },
-    { type: "Family Law", count: 15, percentage: 12, color: "bg-purple-500" },
+    { type: "Family Law", count: 15, percentage: 12, color: "bg-[#262f43]" },
     { type: "Criminal Law", count: 10, percentage: 8, color: "bg-red-500" },
   ]
 
@@ -99,7 +99,7 @@ export default function AnalyticsPage() {
         {/* Header */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Analytics Dashboard</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Analytics Dashboard</h1>
             <p className="text-gray-400">Track your practice performance and insights</p>
           </div>
           <div className="flex gap-3">
@@ -129,7 +129,7 @@ export default function AnalyticsPage() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
             >
-              <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+              <Card className="bg-[#151b29] border-yellow-400/20">
                 <CardContent className="p-6">
                   <div className="flex items-center justify-between">
                     <div>
@@ -146,7 +146,7 @@ export default function AnalyticsPage() {
                         </span>
                       </div>
                     </div>
-                    <div className={`p-3 rounded-xl bg-gradient-to-r from-white/10 to-white/5 ${stat.color}`}>
+                    <div className={`p-3 rounded-xl bg-white/5 ${stat.color}`}>
                       <stat.icon className="w-6 h-6" />
                     </div>
                   </div>
@@ -159,7 +159,7 @@ export default function AnalyticsPage() {
         {/* Charts Row */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* Revenue Chart */}
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardHeader>
               <CardTitle className="text-white flex items-center gap-2">
                 <BarChart3 className="w-5 h-5 text-yellow-400" />
@@ -176,7 +176,7 @@ export default function AnalyticsPage() {
                       <div className="flex-1">
                         <div className="w-full bg-gray-800 rounded-full h-2">
                           <div
-                            className="bg-gradient-to-r from-yellow-400 to-yellow-600 h-2 rounded-full transition-all duration-500"
+                            className="bg-[#FCD34D] h-2 rounded-full transition-colors duration-500"
                             style={{ width: `${(data.revenue / 310000) * 100}%` }}
                           />
                         </div>
@@ -193,7 +193,7 @@ export default function AnalyticsPage() {
           </Card>
 
           {/* Case Types Distribution */}
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardHeader>
               <CardTitle className="text-white flex items-center gap-2">
                 <FileText className="w-5 h-5 text-yellow-400" />
@@ -214,7 +214,7 @@ export default function AnalyticsPage() {
                     </div>
                     <div className="w-full bg-gray-800 rounded-full h-2">
                       <div
-                        className={`${type.color} h-2 rounded-full transition-all duration-500`}
+                        className={`${type.color} h-2 rounded-full transition-colors duration-500`}
                         style={{ width: `${type.percentage}%` }}
                       />
                     </div>
@@ -228,7 +228,7 @@ export default function AnalyticsPage() {
         {/* Performance Metrics and Top Clients */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* Performance Metrics */}
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardHeader>
               <CardTitle className="text-white flex items-center gap-2">
                 <Target className="w-5 h-5 text-yellow-400" />
@@ -265,7 +265,7 @@ export default function AnalyticsPage() {
           </Card>
 
           {/* Top Clients */}
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+          <Card className="bg-[#151b29] border-yellow-400/20">
             <CardHeader>
               <CardTitle className="text-white flex items-center gap-2">
                 <Users className="w-5 h-5 text-yellow-400" />
@@ -278,7 +278,7 @@ export default function AnalyticsPage() {
                 {topClients.map((client, index) => (
                   <div key={client.name} className="flex items-center justify-between p-3 rounded-lg bg-gray-800/30">
                     <div className="flex items-center space-x-3">
-                      <div className="w-8 h-8 bg-gradient-to-r from-yellow-400 to-yellow-600 rounded-full flex items-center justify-center text-black font-bold text-sm">
+                      <div className="w-8 h-8 bg-[#FCD34D] rounded-full flex items-center justify-center text-black font-bold text-sm">
                         {index + 1}
                       </div>
                       <div>
@@ -297,7 +297,7 @@ export default function AnalyticsPage() {
         </div>
 
         {/* Insights and Recommendations */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+        <Card className="bg-[#151b29] border-yellow-400/20">
           <CardHeader>
             <CardTitle className="text-white flex items-center gap-2">
               <AlertCircle className="w-5 h-5 text-yellow-400" />

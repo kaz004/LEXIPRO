@@ -134,7 +134,7 @@ export default function DashboardPage() {
       case "pending":
         return "bg-yellow-500/20 text-yellow-400 border-yellow-500/30"
       case "completed":
-        return "bg-purple-500/20 text-purple-400 border-purple-500/30"
+        return "bg-white/10 text-[#FCD34D] border-white/10"
       default:
         return "bg-gray-500/20 text-gray-400 border-gray-500/30"
     }
@@ -177,14 +177,14 @@ export default function DashboardPage() {
           className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6"
         >
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Good morning, Adv. Priya Sharma</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Good morning, Adv. Priya Sharma</h1>
             <p className="text-gray-400 text-lg">
               You have {stats.activeBids} active bids and {upcomingAppointments.length} appointments today
             </p>
           </div>
-          <div className="flex gap-3">
+          <div className="flex flex-wrap gap-3">
             <Button
-              className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+              className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
               asChild
             >
               <Link href="/marketplace">
@@ -212,7 +212,7 @@ export default function DashboardPage() {
           transition={{ duration: 0.5, delay: 0.1 }}
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"
         >
-          <Card className="bg-gradient-to-br from-gray-900/50 to-black/50 border-[#FCD34D]/20 backdrop-blur-sm">
+          <Card className="bg-[#151b29] border-[#FCD34D]/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -223,14 +223,14 @@ export default function DashboardPage() {
                     +12% from last month
                   </p>
                 </div>
-                <div className="w-12 h-12 bg-gradient-to-r from-[#FCD34D]/20 to-yellow-600/20 rounded-xl flex items-center justify-center">
+                <div className="w-12 h-12 bg-[#151b29] rounded-xl flex items-center justify-center">
                   <Briefcase className="w-6 h-6 text-[#FCD34D]" />
                 </div>
               </div>
             </CardContent>
           </Card>
 
-          <Card className="bg-gradient-to-br from-gray-900/50 to-black/50 border-[#FCD34D]/20 backdrop-blur-sm">
+          <Card className="bg-[#151b29] border-[#FCD34D]/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -240,14 +240,14 @@ export default function DashboardPage() {
                     <Target className="w-4 h-4 mr-1" />5 pending responses
                   </p>
                 </div>
-                <div className="w-12 h-12 bg-gradient-to-r from-blue-500/20 to-blue-600/20 rounded-xl flex items-center justify-center">
+                <div className="w-12 h-12 bg-[#151b29] rounded-xl flex items-center justify-center">
                   <Target className="w-6 h-6 text-blue-400" />
                 </div>
               </div>
             </CardContent>
           </Card>
 
-          <Card className="bg-gradient-to-br from-gray-900/50 to-black/50 border-[#FCD34D]/20 backdrop-blur-sm">
+          <Card className="bg-[#151b29] border-[#FCD34D]/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -258,14 +258,14 @@ export default function DashboardPage() {
                     +18% from last month
                   </p>
                 </div>
-                <div className="w-12 h-12 bg-gradient-to-r from-green-500/20 to-green-600/20 rounded-xl flex items-center justify-center">
+                <div className="w-12 h-12 bg-[#151b29] rounded-xl flex items-center justify-center">
                   <DollarSign className="w-6 h-6 text-green-400" />
                 </div>
               </div>
             </CardContent>
           </Card>
 
-          <Card className="bg-gradient-to-br from-gray-900/50 to-black/50 border-[#FCD34D]/20 backdrop-blur-sm">
+          <Card className="bg-[#151b29] border-[#FCD34D]/20">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -279,7 +279,7 @@ export default function DashboardPage() {
                     Top 5% lawyers
                   </p>
                 </div>
-                <div className="w-12 h-12 bg-gradient-to-r from-[#FCD34D]/20 to-yellow-600/20 rounded-xl flex items-center justify-center">
+                <div className="w-12 h-12 bg-[#151b29] rounded-xl flex items-center justify-center">
                   <Star className="w-6 h-6 text-[#FCD34D]" />
                 </div>
               </div>
@@ -318,7 +318,7 @@ export default function DashboardPage() {
             <TabsContent value="overview" className="space-y-6">
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
                 {/* Performance Metrics */}
-                <Card className="lg:col-span-2 bg-gradient-to-br from-gray-900/50 to-black/50 border-[#FCD34D]/20 backdrop-blur-sm">
+                <Card className="lg:col-span-2 bg-[#151b29] border-[#FCD34D]/20">
                   <CardHeader>
                     <CardTitle className="text-white flex items-center gap-2">
                       <BarChart3 className="w-5 h-5 text-[#FCD34D]" />
@@ -360,7 +360,7 @@ export default function DashboardPage() {
                 </Card>
 
                 {/* Quick Actions */}
-                <Card className="bg-gradient-to-br from-gray-900/50 to-black/50 border-[#FCD34D]/20 backdrop-blur-sm">
+                <Card className="bg-[#151b29] border-[#FCD34D]/20">
                   <CardHeader>
                     <CardTitle className="text-white flex items-center gap-2">
                       <Zap className="w-5 h-5 text-[#FCD34D]" />
@@ -370,7 +370,7 @@ export default function DashboardPage() {
                   </CardHeader>
                   <CardContent className="space-y-4">
                     <Button
-                      className="w-full bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+                      className="w-full bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
                       asChild
                     >
                       <Link href="/ai-assistant">
@@ -420,7 +420,7 @@ export default function DashboardPage() {
               <div className="flex justify-between items-center">
                 <h3 className="text-xl font-semibold text-white">Recent Cases</h3>
                 <Button
-                  className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+                  className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
                   asChild
                 >
                   <Link href="/cases">
@@ -438,7 +438,7 @@ export default function DashboardPage() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: index * 0.1 }}
                   >
-                    <Card className="bg-gradient-to-br from-gray-900/50 to-black/50 border-[#FCD34D]/20 backdrop-blur-sm hover:border-[#FCD34D]/40 transition-all duration-300">
+                    <Card className="bg-[#151b29] border-[#FCD34D]/20 hover:border-[#FCD34D]/40 transition-colors duration-300">
                       <CardContent className="p-6">
                         <div className="flex items-start justify-between">
                           <div className="flex-1">
@@ -479,7 +479,7 @@ export default function DashboardPage() {
               <div className="flex justify-between items-center">
                 <h3 className="text-xl font-semibold text-white">Today's Appointments</h3>
                 <Button
-                  className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+                  className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
                   asChild
                 >
                   <Link href="/appointments">
@@ -499,11 +499,11 @@ export default function DashboardPage() {
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.5, delay: index * 0.1 }}
                     >
-                      <Card className="bg-gradient-to-br from-gray-900/50 to-black/50 border-[#FCD34D]/20 backdrop-blur-sm hover:border-[#FCD34D]/40 transition-all duration-300">
+                      <Card className="bg-[#151b29] border-[#FCD34D]/20 hover:border-[#FCD34D]/40 transition-colors duration-300">
                         <CardContent className="p-6">
                           <div className="flex items-center justify-between">
                             <div className="flex items-center gap-4">
-                              <div className="w-12 h-12 bg-gradient-to-r from-[#FCD34D]/20 to-yellow-600/20 rounded-xl flex items-center justify-center">
+                              <div className="w-12 h-12 bg-[#151b29] rounded-xl flex items-center justify-center">
                                 <IconComponent className="w-6 h-6 text-[#FCD34D]" />
                               </div>
                               <div>
@@ -556,7 +556,7 @@ export default function DashboardPage() {
 
             <TabsContent value="analytics" className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <Card className="bg-gradient-to-br from-gray-900/50 to-black/50 border-[#FCD34D]/20 backdrop-blur-sm">
+                <Card className="bg-[#151b29] border-[#FCD34D]/20">
                   <CardHeader>
                     <CardTitle className="text-white text-lg">Case Distribution</CardTitle>
                   </CardHeader>
@@ -583,7 +583,7 @@ export default function DashboardPage() {
                   </CardContent>
                 </Card>
 
-                <Card className="bg-gradient-to-br from-gray-900/50 to-black/50 border-[#FCD34D]/20 backdrop-blur-sm">
+                <Card className="bg-[#151b29] border-[#FCD34D]/20">
                   <CardHeader>
                     <CardTitle className="text-white text-lg">Monthly Revenue</CardTitle>
                   </CardHeader>
@@ -605,7 +605,7 @@ export default function DashboardPage() {
                   </CardContent>
                 </Card>
 
-                <Card className="bg-gradient-to-br from-gray-900/50 to-black/50 border-[#FCD34D]/20 backdrop-blur-sm">
+                <Card className="bg-[#151b29] border-[#FCD34D]/20">
                   <CardHeader>
                     <CardTitle className="text-white text-lg">Client Satisfaction</CardTitle>
                   </CardHeader>

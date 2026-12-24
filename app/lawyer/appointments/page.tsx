@@ -43,7 +43,7 @@ export default function LawyerAppointmentsPage() {
       clientName: "Sarah Johnson",
       clientEmail: "sarah.johnson@email.com",
       clientPhone: "+91 98765 43210",
-      clientAvatar: "/placeholder.svg?height=40&width=40",
+      clientAvatar: "",
       title: "Contract Review Meeting",
       type: "consultation",
       date: "2024-01-18",
@@ -61,7 +61,7 @@ export default function LawyerAppointmentsPage() {
       clientName: "Michael Brown",
       clientEmail: "michael.brown@email.com",
       clientPhone: "+91 87654 32109",
-      clientAvatar: "/placeholder.svg?height=40&width=40",
+      clientAvatar: "",
       title: "Legal Consultation",
       type: "consultation",
       date: "2024-01-18",
@@ -79,7 +79,7 @@ export default function LawyerAppointmentsPage() {
       clientName: "Emma Wilson",
       clientEmail: "emma.wilson@email.com",
       clientPhone: "+91 76543 21098",
-      clientAvatar: "/placeholder.svg?height=40&width=40",
+      clientAvatar: "",
       title: "Document Signing",
       type: "meeting",
       date: "2024-01-19",
@@ -97,7 +97,7 @@ export default function LawyerAppointmentsPage() {
       clientName: "David Chen",
       clientEmail: "david.chen@email.com",
       clientPhone: "+91 65432 10987",
-      clientAvatar: "/placeholder.svg?height=40&width=40",
+      clientAvatar: "",
       title: "Case Strategy Discussion",
       type: "meeting",
       date: "2024-01-19",
@@ -115,7 +115,7 @@ export default function LawyerAppointmentsPage() {
       clientName: "Lisa Anderson",
       clientEmail: "lisa.anderson@email.com",
       clientPhone: "+91 54321 09876",
-      clientAvatar: "/placeholder.svg?height=40&width=40",
+      clientAvatar: "",
       title: "Follow-up Consultation",
       type: "follow-up",
       date: "2024-01-20",
@@ -187,7 +187,7 @@ export default function LawyerAppointmentsPage() {
         {/* Header */}
         <header className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6">
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Appointments</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Appointments</h1>
             <p className="text-gray-400">Manage your client meetings and schedule</p>
           </div>
         </header>
@@ -203,7 +203,7 @@ export default function LawyerAppointmentsPage() {
         {/* Search & Calendar */}
         <main className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           {/* Appointments list */}
-          <Card className="lg:col-span-2 bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl">
+          <Card className="lg:col-span-2 bg-[#151b29] border-[#FCD34D]/30">
             <CardContent className="p-6">
               {/* Search */}
               <div className="relative mb-4">
@@ -262,7 +262,7 @@ export default function LawyerAppointmentsPage() {
           </Card>
 
           {/* Calendar */}
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl">
+          <Card className="bg-[#151b29] border-[#FCD34D]/30">
             <CardContent className="p-6">
               <CardTitle className="mb-4 text-white">Calendar</CardTitle>
               <Calendar
@@ -295,9 +295,9 @@ function StatCard({ title, value, icon: Icon, accent }: StatCardProps) {
   }
   return (
     <Card
-      className={`bg-gradient-to-br from-gray-900/80 to-black/80 ${
+      className={`bg-[#151b29] ${
         accent ? borderColors[accent] : "border-[#FCD34D]/30"
-      } backdrop-blur-xl`}
+      }`}
     >
       <CardContent className="p-6">
         <div className="flex items-center justify-between">
@@ -336,7 +336,7 @@ function TabPane({ value, appointments, getStatusColor, getStatusIcon }: TabPane
                 <CardContent className="p-4">
                   <div className="flex items-center gap-4">
                     <Avatar className="h-10 w-10 ring-1 ring-[#FCD34D]/30">
-                      <AvatarImage src={apt.clientAvatar || "/placeholder.svg"} />
+                      <AvatarImage src={apt.clientAvatar} />
                       <AvatarFallback className="bg-[#FCD34D] text-black font-bold">
                         {apt.clientName
                           .split(" ")
@@ -368,17 +368,6 @@ function TabPane({ value, appointments, getStatusColor, getStatusIcon }: TabPane
                         <span>{apt.location}</span>
                       </div>
                     </div>
-
-                    <Button
-                      size="sm"
-                      variant="outline"
-                      className="bg-transparent text-[#FCD34D] hover:bg-[#FCD34D]/10 border-[#FCD34D]/30"
-                      asChild
-                    >
-                      <Link href={`/lawyer/appointments/${apt.id}`}>
-                        <Eye className="h-4 w-4" />
-                      </Link>
-                    </Button>
                   </div>
                 </CardContent>
               </Card>

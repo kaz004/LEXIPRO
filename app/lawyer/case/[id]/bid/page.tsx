@@ -89,10 +89,10 @@ export default function LawyerCaseBidPage() {
       <DashboardLayout userType="lawyer">
         <div className="flex flex-col items-center justify-center h-full text-gray-400">
           <Gavel className="w-20 h-20 mb-4" />
-          <h1 className="text-2xl font-bold text-white mb-2">Case Not Found</h1>
+          <h1 className="text-2xl font-serif text-white mb-2">Case Not Found</h1>
           <p className="text-lg">The case you are looking for does not exist or has been closed.</p>
           <Button
-            className="mt-6 bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white font-semibold"
+            className="mt-6 bg-[#1c2333] hover:bg-[#262f43] text-white font-semibold"
             asChild
           >
             <Link href="/lawyer/marketplace">
@@ -147,17 +147,17 @@ export default function LawyerCaseBidPage() {
       <div className="space-y-8">
         {/* Header */}
         <div className="flex items-center gap-4">
-          <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl flex items-center justify-center">
+          <div className="w-12 h-12 bg-[#1c2333] rounded-xl flex items-center justify-center">
             <Gavel className="w-6 h-6 text-white" />
           </div>
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Case Details & Bid</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Case Details & Bid</h1>
             <p className="text-gray-400">Review the case and submit your proposal</p>
           </div>
         </div>
 
         {/* Case Details Card */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl">
+        <Card className="bg-[#151b29] border-[#FCD34D]/30">
           <CardHeader>
             <CardTitle className="text-white text-3xl mb-2">{case_item.title}</CardTitle>
             <CardDescription className="text-gray-400 flex items-center gap-4">
@@ -199,7 +199,7 @@ export default function LawyerCaseBidPage() {
         </Card>
 
         {/* Submit Bid Form */}
-        <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+        <Card className="bg-white/5 border-white/10">
           <CardHeader>
             <CardTitle className="text-white flex items-center gap-2">
               <DollarSign className="w-5 h-5 text-green-400" />
@@ -243,7 +243,7 @@ export default function LawyerCaseBidPage() {
               <Button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full bg-gradient-to-r from-green-500 to-teal-500 hover:from-green-600 hover:to-teal-600 text-white font-semibold"
+                className="w-full bg-[#1c2333] hover:bg-[#262f43] text-white font-semibold"
               >
                 {isSubmitting ? (
                   <div className="flex items-center gap-2">

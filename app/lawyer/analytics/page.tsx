@@ -66,7 +66,7 @@ export default function LawyerAnalyticsPage() {
         {/* Header */}
         <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6">
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Analytics & Reports</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Analytics & Reports</h1>
             <p className="text-gray-400">Gain insights into your practice performance</p>
           </div>
           <Select value={timeframe} onValueChange={setTimeframe}>
@@ -85,7 +85,7 @@ export default function LawyerAnalyticsPage() {
 
         {/* Key Metrics */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl">
+          <Card className="bg-[#151b29] border-[#FCD34D]/30">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -96,7 +96,7 @@ export default function LawyerAnalyticsPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-blue-500/30 backdrop-blur-xl">
+          <Card className="bg-[#151b29] border-blue-500/30">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -107,7 +107,7 @@ export default function LawyerAnalyticsPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-green-500/30 backdrop-blur-xl">
+          <Card className="bg-[#151b29] border-green-500/30">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -118,7 +118,7 @@ export default function LawyerAnalyticsPage() {
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-500/30 backdrop-blur-xl">
+          <Card className="bg-[#151b29] border-yellow-500/30">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -135,7 +135,7 @@ export default function LawyerAnalyticsPage() {
 
         {/* Charts Section */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl">
+          <Card className="bg-[#151b29] border-[#FCD34D]/30">
             <CardHeader>
               <CardTitle className="text-white">Revenue & Cases Overview</CardTitle>
               <CardDescription className="text-gray-400">Monthly revenue and number of cases handled.</CardDescription>
@@ -153,7 +153,7 @@ export default function LawyerAnalyticsPage() {
             </CardContent>
           </Card>
 
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl">
+          <Card className="bg-[#151b29] border-[#FCD34D]/30">
             <CardHeader>
               <CardTitle className="text-white">Case Categories Distribution</CardTitle>
               <CardDescription className="text-gray-400">
@@ -172,7 +172,7 @@ export default function LawyerAnalyticsPage() {
             </CardContent>
           </Card>
 
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl">
+          <Card className="bg-[#151b29] border-[#FCD34D]/30">
             <CardHeader>
               <CardTitle className="text-white">Client Acquisition Trend</CardTitle>
               <CardDescription className="text-gray-400">New clients acquired over time.</CardDescription>
@@ -189,7 +189,7 @@ export default function LawyerAnalyticsPage() {
             </CardContent>
           </Card>
 
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl">
+          <Card className="bg-[#151b29] border-[#FCD34D]/30">
             <CardHeader>
               <CardTitle className="text-white">Average Case Duration</CardTitle>
               <CardDescription className="text-gray-400">Average days to resolve a case.</CardDescription>
@@ -209,7 +209,7 @@ export default function LawyerAnalyticsPage() {
         </div>
 
         {/* Client Satisfaction */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl">
+        <Card className="bg-[#151b29] border-[#FCD34D]/30">
           <CardHeader>
             <CardTitle className="text-white">Client Satisfaction Breakdown</CardTitle>
             <CardDescription className="text-gray-400">Distribution of client ratings.</CardDescription>

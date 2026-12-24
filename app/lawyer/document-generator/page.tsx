@@ -150,12 +150,12 @@ export default function LawyerDocumentGeneratorPage() {
       <div className="space-y-8">
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">AI Document Generator</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">AI Document Generator</h1>
             <p className="text-gray-400">Generate legal documents quickly with AI assistance.</p>
           </div>
         </div>
 
-        <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+        <Card className="bg-white/5 border-white/10">
           <CardHeader>
             <CardTitle className="text-white">Generate New Document</CardTitle>
           </CardHeader>
@@ -194,7 +194,7 @@ export default function LawyerDocumentGeneratorPage() {
             <Button
               onClick={handleGenerateDocument}
               disabled={isLoading || !documentType || !inputDetails}
-              className="w-full bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white font-semibold"
+              className="w-full bg-[#1c2333] hover:bg-[#262f43] text-white font-semibold"
             >
               {isLoading ? (
                 <>
@@ -210,7 +210,7 @@ export default function LawyerDocumentGeneratorPage() {
         </Card>
 
         {generatedDocument && (
-          <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+          <Card className="bg-white/5 border-white/10">
             <CardHeader>
               <CardTitle className="text-white">Generated Document</CardTitle>
             </CardHeader>

@@ -44,7 +44,7 @@ const mockConversations: Conversation[] = [
   {
     id: "1",
     name: "Adv. Rahul Sharma",
-    avatar: "/placeholder-user.jpg",
+    avatar: "",
     lastMessage: "Sure, I'll send over the draft by EOD.",
     lastMessageTime: new Date("2024-07-15T10:30:00Z"),
     unreadCount: 1,
@@ -78,7 +78,7 @@ const mockConversations: Conversation[] = [
   {
     id: "2",
     name: "Client Support",
-    avatar: "/placeholder-logo.svg",
+    avatar: "",
     lastMessage: "Your request has been escalated.",
     lastMessageTime: new Date("2024-07-14T16:00:00Z"),
     unreadCount: 0,
@@ -107,7 +107,7 @@ const mockConversations: Conversation[] = [
   {
     id: "3",
     name: "Adv. Priya Singh",
-    avatar: "/placeholder-user.jpg",
+    avatar: "",
     lastMessage: "Let's schedule a call next week.",
     lastMessageTime: new Date("2024-07-13T09:00:00Z"),
     unreadCount: 0,
@@ -169,16 +169,16 @@ export default function ClientMessagesPage() {
       <div className="space-y-8">
         {/* Header */}
         <div className="flex items-center gap-4">
-          <div className="w-12 h-12 bg-gradient-to-r from-green-500 to-teal-500 rounded-xl flex items-center justify-center">
+          <div className="w-12 h-12 bg-[#1c2333] rounded-xl flex items-center justify-center">
             <MessageSquare className="w-6 h-6 text-white" />
           </div>
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Messages</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Messages</h1>
             <p className="text-gray-400">Communicate securely with your lawyers and support</p>
           </div>
         </div>
 
-        <Card className="bg-white/5 backdrop-blur-sm border-white/10 flex flex-col lg:flex-row h-[80vh]">
+        <Card className="bg-white/5 border-white/10 flex flex-col lg:flex-row h-[80vh]">
           {/* Conversation List */}
           <div className="w-full lg:w-1/3 border-r border-white/10 p-4 flex flex-col">
             <div className="relative mb-4">
@@ -201,7 +201,7 @@ export default function ClientMessagesPage() {
                     onClick={() => setSelectedConversation(conv)}
                   >
                     <Avatar className="h-10 w-10">
-                      <AvatarImage src={conv.avatar || "/placeholder.svg"} alt={`${conv.name} Avatar`} />
+                      <AvatarImage src={conv.avatar} alt={`${conv.name} Avatar`} />
                       <AvatarFallback>{conv.name.charAt(0)}</AvatarFallback>
                     </Avatar>
                     <div className="flex-1">
@@ -228,7 +228,7 @@ export default function ClientMessagesPage() {
                   <div className="flex items-center gap-3">
                     <Avatar className="h-10 w-10">
                       <AvatarImage
-                        src={selectedConversation.avatar || "/placeholder.svg"}
+                        src={selectedConversation.avatar}
                         alt={`${selectedConversation.name} Avatar`}
                       />
                       <AvatarFallback>{selectedConversation.name.charAt(0)}</AvatarFallback>
@@ -274,7 +274,7 @@ export default function ClientMessagesPage() {
                           {message.sender === "other" && (
                             <Avatar className="h-8 w-8 border border-blue-400">
                               <AvatarImage
-                                src={selectedConversation.avatar || "/placeholder.svg"}
+                                src={selectedConversation.avatar}
                                 alt={`${selectedConversation.name} Avatar`}
                               />
                               <AvatarFallback>{selectedConversation.name.charAt(0)}</AvatarFallback>
@@ -294,7 +294,6 @@ export default function ClientMessagesPage() {
                           </div>
                           {message.sender === "me" && (
                             <Avatar className="h-8 w-8 border border-gray-400">
-                              <AvatarImage src="/placeholder-user.jpg" alt="User Avatar" />
                               <AvatarFallback>You</AvatarFallback>
                             </Avatar>
                           )}
@@ -334,7 +333,7 @@ export default function ClientMessagesPage() {
                     <Button
                       onClick={handleSendMessage}
                       disabled={inputMessage.trim() === ""}
-                      className="bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-blue-600 hover:to-cyan-600 text-white font-semibold"
+                      className="bg-[#1c2333] hover:bg-[#262f43] text-white font-semibold"
                     >
                       <Send className="w-5 h-5" />
                       <span className="sr-only">Send message</span>

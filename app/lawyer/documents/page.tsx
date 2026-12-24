@@ -125,18 +125,18 @@ export default function LawyerDocumentsPage() {
       <div className="space-y-8">
         {/* Header */}
         <div className="flex items-center gap-4">
-          <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl flex items-center justify-center">
+          <div className="w-12 h-12 bg-[#1c2333] rounded-xl flex items-center justify-center">
             <FileText className="w-6 h-6 text-white" />
           </div>
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Document Management</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Document Management</h1>
             <p className="text-gray-400">Organize, generate, and share your legal documents</p>
           </div>
         </div>
 
         {/* Action Buttons */}
         <div className="flex flex-wrap gap-4">
-          <Button className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white font-semibold">
+          <Button className="bg-[#1c2333] hover:bg-[#262f43] text-white font-semibold">
             <Plus className="w-4 h-4 mr-2" />
             New Document
           </Button>
@@ -157,7 +157,7 @@ export default function LawyerDocumentsPage() {
         </div>
 
         {/* Filters Section */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-purple-500/30 backdrop-blur-xl">
+        <Card className="bg-[#151b29] border-white/10">
           <CardContent className="p-6">
             <div className="flex flex-col lg:flex-row gap-4">
               <div className="flex-1">
@@ -167,17 +167,17 @@ export default function LawyerDocumentsPage() {
                     placeholder="Search documents by name, category, or type..."
                     value={searchTerm}
                     onChange={(e) => setSearchTerm(e.target.value)}
-                    className="pl-12 h-12 bg-gray-800/50 border-purple-500/20 text-white placeholder:text-gray-400 backdrop-blur-sm"
+                    className="pl-12 h-12 bg-gray-800/50 border-white/10 text-white placeholder:text-gray-400"
                   />
                 </div>
               </div>
 
               <Select value={selectedCategory} onValueChange={setSelectedCategory}>
-                <SelectTrigger className="w-full lg:w-48 h-12 bg-gray-800/50 border-purple-500/20 text-white backdrop-blur-sm">
+                <SelectTrigger className="w-full lg:w-48 h-12 bg-gray-800/50 border-white/10 text-white">
                   <Filter className="w-4 h-4 mr-2" />
                   <SelectValue placeholder="Category" />
                 </SelectTrigger>
-                <SelectContent className="bg-gray-800 border-purple-500/20 backdrop-blur-xl">
+                <SelectContent className="bg-gray-800 border-white/10">
                   <SelectItem value="all">All Categories</SelectItem>
                   {categories.map((cat) => (
                     <SelectItem key={cat} value={cat}>
@@ -188,11 +188,11 @@ export default function LawyerDocumentsPage() {
               </Select>
 
               <Select value={selectedType} onValueChange={setSelectedType}>
-                <SelectTrigger className="w-full lg:w-48 h-12 bg-gray-800/50 border-purple-500/20 text-white backdrop-blur-sm">
+                <SelectTrigger className="w-full lg:w-48 h-12 bg-gray-800/50 border-white/10 text-white">
                   <Filter className="w-4 h-4 mr-2" />
                   <SelectValue placeholder="File Type" />
                 </SelectTrigger>
-                <SelectContent className="bg-gray-800 border-purple-500/20 backdrop-blur-xl">
+                <SelectContent className="bg-gray-800 border-white/10">
                   <SelectItem value="all">All Types</SelectItem>
                   {types.map((type) => (
                     <SelectItem key={type} value={type}>
@@ -203,11 +203,11 @@ export default function LawyerDocumentsPage() {
               </Select>
 
               <Select value={sortBy} onValueChange={setSortBy}>
-                <SelectTrigger className="w-full lg:w-48 h-12 bg-gray-800/50 border-purple-500/20 text-white backdrop-blur-sm">
+                <SelectTrigger className="w-full lg:w-48 h-12 bg-gray-800/50 border-white/10 text-white">
                   <SortAsc className="w-4 h-4 mr-2" />
                   <SelectValue placeholder="Sort by" />
                 </SelectTrigger>
-                <SelectContent className="bg-gray-800 border-purple-500/20 backdrop-blur-xl">
+                <SelectContent className="bg-gray-800 border-white/10">
                   <SelectItem value="lastModified">Last Modified</SelectItem>
                   <SelectItem value="nameAsc">Name (A-Z)</SelectItem>
                   <SelectItem value="sizeDesc">Size (High to Low)</SelectItem>
@@ -220,7 +220,7 @@ export default function LawyerDocumentsPage() {
         {/* Document List */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredDocuments.length === 0 ? (
-            <Card className="lg:col-span-3 bg-gradient-to-br from-gray-900/50 to-black/50 border-purple-500/20 backdrop-blur-sm">
+            <Card className="lg:col-span-3 bg-[#151b29] border-white/10">
               <CardContent className="p-12 text-center">
                 <FileText className="w-16 h-16 text-gray-400 mx-auto mb-4" />
                 <h3 className="text-xl font-semibold text-white mb-2">No Documents Found</h3>
@@ -233,7 +233,7 @@ export default function LawyerDocumentsPage() {
                     setSelectedCategory("all")
                     setSelectedType("all")
                   }}
-                  className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white font-semibold"
+                  className="bg-[#1c2333] hover:bg-[#262f43] text-white font-semibold"
                 >
                   Clear Filters
                 </Button>
@@ -243,7 +243,7 @@ export default function LawyerDocumentsPage() {
             filteredDocuments.map((doc) => (
               <Card
                 key={doc.id}
-                className="bg-white/5 backdrop-blur-sm border-white/10 hover:border-purple-500/60 transition-all duration-300"
+                className="bg-white/5 border-white/10 hover:border-purple-500/60 transition-colors duration-300"
               >
                 <CardHeader className="flex flex-row items-center justify-between">
                   <CardTitle className="text-white flex items-center gap-2">
@@ -251,11 +251,11 @@ export default function LawyerDocumentsPage() {
                     {doc.name}
                   </CardTitle>
                   <div className="flex items-center gap-2">
-                    <Button variant="ghost" size="icon" className="text-gray-400 hover:text-purple-400">
+                    <Button variant="ghost" size="icon" className="text-gray-400 hover:text-[#FCD34D]">
                       <Edit className="w-4 h-4" />
                       <span className="sr-only">Edit</span>
                     </Button>
-                    <Button variant="ghost" size="icon" className="text-gray-400 hover:text-purple-400">
+                    <Button variant="ghost" size="icon" className="text-gray-400 hover:text-[#FCD34D]">
                       <Share2 className="w-4 h-4" />
                       <span className="sr-only">Share</span>
                     </Button>
@@ -279,7 +279,7 @@ export default function LawyerDocumentsPage() {
                   <div className="pt-4">
                     <Button
                       variant="outline"
-                      className="w-full bg-purple-500/20 border-purple-500/30 text-purple-300 hover:bg-purple-500/30 hover:text-purple-200"
+                      className="w-full bg-white/10 border-white/10 text-[#FCD34D] hover:bg-purple-500/30 hover:text-purple-200"
                     >
                       <Download className="w-4 h-4 mr-2" />
                       Download

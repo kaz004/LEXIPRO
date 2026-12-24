@@ -40,7 +40,7 @@ const mockLawyers: Lawyer[] = [
     location: "Mumbai, Maharashtra",
     hourlyRate: "₹3,500 - ₹5,000",
     availability: "available",
-    avatar: "/placeholder-user.jpg",
+    avatar: "",
     bio: "Experienced corporate lawyer specializing in startup legal frameworks and contract negotiations. Helped 200+ startups with legal compliance.",
     languages: ["English", "Hindi", "Marathi"],
     successRate: 94,
@@ -56,7 +56,7 @@ const mockLawyers: Lawyer[] = [
     location: "Delhi, NCR",
     hourlyRate: "₹4,000 - ₹6,000",
     availability: "busy",
-    avatar: "/placeholder-user.jpg",
+    avatar: "",
     bio: "Senior employment law specialist with extensive experience in labor disputes and HR compliance. Successfully resolved 300+ employment cases.",
     languages: ["English", "Hindi", "Punjabi"],
     successRate: 91,
@@ -72,7 +72,7 @@ const mockLawyers: Lawyer[] = [
     location: "Bangalore, Karnataka",
     hourlyRate: "₹5,000 - ₹7,500",
     availability: "available",
-    avatar: "/placeholder-user.jpg",
+    avatar: "",
     bio: "IP law expert with deep knowledge in patent filing and trademark protection. Secured 500+ patents for tech companies and startups.",
     languages: ["English", "Hindi", "Kannada"],
     successRate: 96,
@@ -88,7 +88,7 @@ const mockLawyers: Lawyer[] = [
     location: "Chennai, Tamil Nadu",
     hourlyRate: "₹3,000 - ₹4,500",
     availability: "available",
-    avatar: "/placeholder-user.jpg",
+    avatar: "",
     bio: "Real estate law veteran with 15 years of experience in property disputes and construction law. Handled transactions worth ₹500+ crores.",
     languages: ["English", "Tamil", "Telugu"],
     successRate: 89,
@@ -104,7 +104,7 @@ const mockLawyers: Lawyer[] = [
     location: "Mumbai, Maharashtra",
     hourlyRate: "₹2,500 - ₹4,000",
     availability: "offline",
-    avatar: "/placeholder-user.jpg",
+    avatar: "",
     bio: "Compassionate family law attorney specializing in divorce proceedings and child custody cases. Known for sensitive handling of family matters.",
     languages: ["English", "Hindi", "Marathi"],
     successRate: 92,
@@ -167,12 +167,12 @@ export default function ClientMarketplacePage() {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, delay: index * 0.1 }}
     >
-      <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl hover:border-[#FCD34D]/60 transition-all duration-300 shadow-2xl">
+      <Card className="bg-[#151b29] border-[#FCD34D]/30 hover:border-[#FCD34D]/60 transition-colors duration-300 shadow-2xl">
         <CardContent className="p-8">
           <div className="flex flex-col lg:flex-row gap-6">
-            <div className="flex items-start gap-4">
+            <div className="flex w-full flex-col items-start gap-4 sm:flex-row">
               <Avatar className="w-20 h-20 border-2 border-[#FCD34D]/30">
-                <AvatarImage src={lawyer.avatar || "/placeholder.svg"} alt={lawyer.name} />
+                <AvatarImage src={lawyer.avatar} alt={lawyer.name} />
                 <AvatarFallback className="bg-[#FCD34D]/20 text-[#FCD34D] text-lg font-semibold">
                   {lawyer.name
                     .split(" ")
@@ -180,11 +180,11 @@ export default function ClientMarketplacePage() {
                     .join("")}
                 </AvatarFallback>
               </Avatar>
-              <div className="flex-1">
+              <div className="min-w-0 flex-1">
                 <div className="flex items-start justify-between mb-2">
                   <div>
                     <h3 className="text-2xl font-bold text-white mb-1">{lawyer.name}</h3>
-                    <div className="flex items-center gap-2 mb-2">
+                    <div className="flex flex-wrap items-center gap-2 mb-2">
                       <div className="flex items-center">
                         <Star className="w-4 h-4 text-yellow-400 fill-current" />
                         <span className="text-white font-semibold ml-1">{lawyer.rating}</span>
@@ -224,7 +224,7 @@ export default function ClientMarketplacePage() {
                   </div>
                 </div>
 
-                <div className="flex items-center gap-4 text-sm text-gray-400 mb-4">
+                <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-gray-400 mb-4">
                   <span className="flex items-center">
                     <MapPin className="w-4 h-4 mr-1" />
                     {lawyer.location}
@@ -232,9 +232,9 @@ export default function ClientMarketplacePage() {
                   <span>Languages: {lawyer.languages.join(", ")}</span>
                 </div>
 
-                <div className="flex gap-3">
+                <div className="flex flex-wrap gap-3">
                   <Button
-                    className="flex-1 bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+                    className="flex-1 bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
                     asChild
                   >
                     <Link href="/client/post-case">
@@ -285,11 +285,11 @@ export default function ClientMarketplacePage() {
         {/* Header */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Lawyer Marketplace</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Lawyer Marketplace</h1>
             <p className="text-gray-400">Find the right legal professional for your needs</p>
           </div>
           <Button
-            className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white font-semibold"
+            className="bg-[#1c2333] hover:bg-[#262f43] text-white font-semibold"
             asChild
           >
             <Link href="/client/post-case">
@@ -300,27 +300,27 @@ export default function ClientMarketplacePage() {
         </div>
 
         {/* Filters Section */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl">
+        <Card className="bg-[#151b29] border-[#FCD34D]/30">
           <CardContent className="p-6">
             <div className="flex flex-col lg:flex-row gap-4">
-              <div className="flex-1">
+              <div className="min-w-0 flex-1">
                 <div className="relative">
                   <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 w-5 h-5" />
                   <Input
                     placeholder="Search lawyers by name, specialization, or expertise..."
                     value={searchTerm}
                     onChange={(e) => setSearchTerm(e.target.value)}
-                    className="pl-12 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white placeholder:text-gray-400 backdrop-blur-sm"
+                    className="pl-12 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white placeholder:text-gray-400"
                   />
                 </div>
               </div>
 
               <Select value={selectedSpecialization} onValueChange={setSelectedSpecialization}>
-                <SelectTrigger className="w-full lg:w-64 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white backdrop-blur-sm">
+                <SelectTrigger className="w-full lg:w-64 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white">
                   <Filter className="w-4 h-4 mr-2" />
                   <SelectValue placeholder="Specialization" />
                 </SelectTrigger>
-                <SelectContent className="bg-gray-800 border-[#FCD34D]/20 backdrop-blur-xl">
+                <SelectContent className="bg-gray-800 border-[#FCD34D]/20">
                   <SelectItem value="all">All Specializations</SelectItem>
                   {specializations.map((spec) => (
                     <SelectItem key={spec} value={spec}>
@@ -331,11 +331,11 @@ export default function ClientMarketplacePage() {
               </Select>
 
               <Select value={selectedLocation} onValueChange={setSelectedLocation}>
-                <SelectTrigger className="w-full lg:w-64 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white backdrop-blur-sm">
+                <SelectTrigger className="w-full lg:w-64 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white">
                   <MapPin className="w-4 h-4 mr-2" />
                   <SelectValue placeholder="Location" />
                 </SelectTrigger>
-                <SelectContent className="bg-gray-800 border-[#FCD34D]/20 backdrop-blur-xl">
+                <SelectContent className="bg-gray-800 border-[#FCD34D]/20">
                   <SelectItem value="all">All Locations</SelectItem>
                   {locations.map((location) => (
                     <SelectItem key={location} value={location}>
@@ -346,11 +346,11 @@ export default function ClientMarketplacePage() {
               </Select>
 
               <Select value={sortBy} onValueChange={setSortBy}>
-                <SelectTrigger className="w-full lg:w-48 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white backdrop-blur-sm">
+                <SelectTrigger className="w-full lg:w-48 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white">
                   <SortAsc className="w-4 h-4 mr-2" />
                   <SelectValue placeholder="Sort by" />
                 </SelectTrigger>
-                <SelectContent className="bg-gray-800 border-[#FCD34D]/20 backdrop-blur-xl">
+                <SelectContent className="bg-gray-800 border-[#FCD34D]/20">
                   <SelectItem value="rating">Highest Rated</SelectItem>
                   <SelectItem value="experience">Most Experienced</SelectItem>
                   <SelectItem value="reviews">Most Reviews</SelectItem>
@@ -363,7 +363,7 @@ export default function ClientMarketplacePage() {
         {/* Lawyers List */}
         <div className="space-y-8">
           {filteredLawyers.length === 0 ? (
-            <Card className="bg-gradient-to-br from-gray-900/50 to-black/50 border-[#FCD34D]/20 backdrop-blur-sm">
+            <Card className="bg-[#151b29] border-[#FCD34D]/20">
               <CardContent className="p-12 text-center">
                 <Users className="w-16 h-16 text-gray-400 mx-auto mb-4" />
                 <h3 className="text-xl font-semibold text-white mb-2">No Lawyers Found</h3>
@@ -376,7 +376,7 @@ export default function ClientMarketplacePage() {
                     setSelectedSpecialization("all")
                     setSelectedLocation("all")
                   }}
-                  className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+                  className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
                 >
                   Clear Filters
                 </Button>

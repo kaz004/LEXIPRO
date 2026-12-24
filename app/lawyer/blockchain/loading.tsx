@@ -18,7 +18,7 @@ export default function LawyerBlockchainLoading() {
         </div>
 
         {/* Search Bar Skeleton */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-teal-500/30 backdrop-blur-xl">
+        <Card className="bg-[#151b29] border-white/10">
           <CardContent className="p-6">
             <div className="relative">
               <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 w-5 h-5" />
@@ -28,7 +28,7 @@ export default function LawyerBlockchainLoading() {
         </Card>
 
         {/* Recent Transactions Skeleton */}
-        <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+        <Card className="bg-white/5 border-white/10">
           <CardHeader>
             <Skeleton className="h-6 w-48 mb-2" />
           </CardHeader>
@@ -85,7 +85,7 @@ export default function LawyerBlockchainLoading() {
         </Card>
 
         {/* Recent Blocks Skeleton */}
-        <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+        <Card className="bg-white/5 border-white/10">
           <CardHeader>
             <Skeleton className="h-6 w-48 mb-2" />
           </CardHeader>
