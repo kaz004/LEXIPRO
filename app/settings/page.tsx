@@ -548,7 +548,8 @@ export default function SettingsPage() {
                     <Label className="text-white">API Key</Label>
                     <div className="flex space-x-2">
                       <Input
-                        value="sk-1234567890abcdef1234567890abcdef"
+                        value=""
+                        placeholder="No API key issued yet"
                         readOnly
                         className="bg-gray-800 border-gray-700 text-white font-mono"
                       />

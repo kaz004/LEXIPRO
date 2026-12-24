@@ -1,30 +1,44 @@
-# Lexipro platform
+# LexiPro
 
-*Automatically synced with your [v0.dev](https://v0.dev) deployments*
+A demo legal workspace: two sides of a marketplace where clients post cases and lawyers bid on them,
+plus case files, documents, appointments and an AI assistant.
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/dy701835-3631s-projects/v0-lexipro-platform)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.dev-black?style=for-the-badge)](https://v0.dev/chat/projects/m3WO2sumPhH)
+> **This is a prototype, not a product.** There is no database. Signing in accepts any
+> email and password, and the cases, clients, bids, appointments and analytics are sample data held
+> in the browser. Do not use it for real legal work or real client information.
 
-## Overview
+## What it covers
 
-This repository will stay in sync with your deployed chats on [v0.dev](https://v0.dev).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.dev](https://v0.dev).
+- **Client side** — post a case, review bids, track progress, message a lawyer, see appointments
+- **Lawyer side** — a marketplace of open cases, bidding, case management, clients, documents
+  and analytics
+- **AI assistant** — chat, a case-outcome predictor, intake triage and a document generator, through
+  the Vercel AI SDK and OpenAI
+- **Experiments** — a blockchain-style evidence log, a virtual courtroom and a story mode
 
-## Deployment
+## Run it
 
-Your project is live at:
+```bash
+pnpm install          # or npm install
+pnpm dev              # http://localhost:3000
+pnpm typecheck        # tsc --noEmit
+pnpm build            # production build
+```
 
-**[https://vercel.com/dy701835-3631s-projects/v0-lexipro-platform](https://vercel.com/dy701835-3631s-projects/v0-lexipro-platform)**
+Requires Node.js 20.19+. The AI features need an OpenAI key in `.env.local`. They have no sign-in or rate limit, so do not put a key on a
+public deployment without a spending cap:
 
-## Build your app
+```bash
+OPENAI_API_KEY=sk-...
+```
 
-Continue building your app on:
+Everything else runs without it.
 
-**[https://v0.dev/chat/projects/m3WO2sumPhH](https://v0.dev/chat/projects/m3WO2sumPhH)**
+## Built with
 
-## How It Works
+Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS, shadcn/ui, Radix UI, Framer Motion,
+recharts, and the Vercel AI SDK.
 
-1. Create and modify your project using [v0.dev](https://v0.dev)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+## Licence
+
+MIT. See [LICENSE](LICENSE).

@@ -84,6 +84,9 @@ export default function LoginPage() {
           <CardHeader className="text-center">
             <CardTitle className="text-2xl font-bold text-white">Welcome Back</CardTitle>
             <CardDescription className="text-gray-400">Sign in to your LexiPro account</CardDescription>
+            <p className="mt-3 rounded-lg border border-amber-400/40 bg-amber-400/10 px-3 py-2 text-sm text-amber-200">
+              Demo only: any email and password will sign you in, and nothing is sent to a server.
+            </p>
           </CardHeader>
           <CardContent>
             <Tabs
