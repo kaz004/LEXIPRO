@@ -42,6 +42,8 @@ import { useAuth } from "@/lib/auth-context" // Import useAuth
 
 interface DashboardLayoutProps {
   children: React.ReactNode
+  /** Which side of the product the page belongs to. The sidebar is chosen from the path. */
+  userType?: "client" | "lawyer" | string
 }
 
 export function DashboardLayout({ children }: DashboardLayoutProps) {
