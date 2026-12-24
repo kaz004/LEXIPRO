@@ -1,5 +1,7 @@
 # LexiPro
 
+![LexiPro home page with a sample case and three bids](docs/screenshot.jpg)
+
 A demo legal workspace: two sides of a marketplace where clients post cases and lawyers bid on them,
 plus case files, documents, appointments and an AI assistant.
 

@@ -190,16 +190,6 @@ export default function LawyerAppointmentsPage() {
             <h1 className="text-3xl font-bold text-white mb-2">Appointments</h1>
             <p className="text-gray-400">Manage your client meetings and schedule</p>
           </div>
-
-          <Button
-            className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
-            asChild
-          >
-            <Link href="/lawyer/appointments/new">
-              <Plus className="mr-2 h-4 w-4" />
-              New Appointment
-            </Link>
-          </Button>
         </header>
 
         {/* Stats */}

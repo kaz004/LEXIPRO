@@ -237,9 +237,9 @@ export default function ClientMarketplacePage() {
                     className="flex-1 bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
                     asChild
                   >
-                    <Link href={`/client/lawyer/${lawyer.id}`}>
+                    <Link href="/client/post-case">
                       <Briefcase className="w-4 h-4 mr-2" />
-                      View Profile
+                      Ask for a bid
                     </Link>
                   </Button>
                   <Button
