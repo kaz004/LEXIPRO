@@ -126,7 +126,7 @@ export default function SignupPage() {
     }
 
     if (step === 3) {
-      if (!formData.agreeToTerms) newErrors.agreeToTerms = "You must agree to the terms"
+      if (!formData.agreeToTerms) newErrors.agreeToTerms = "Tick the box to continue"
     }
 
     setErrors(newErrors)
@@ -669,14 +669,7 @@ export default function SignupPage() {
                       }`}
                     />
                     <Label htmlFor="agreeToTerms" className="text-gray-300 text-sm leading-relaxed cursor-pointer">
-                      I agree to the{" "}
-                      <Link href="/terms" className="text-[#FCD34D] hover:underline">
-                        Terms of Service
-                      </Link>{" "}
-                      and{" "}
-                      <Link href="/privacy" className="text-[#FCD34D] hover:underline">
-                        Privacy Policy
-                      </Link>
+                      I understand this is a demo and will not enter real case details
                     </Label>
                   </div>
                   {errors.agreeToTerms && <p className="text-red-400 text-sm ml-7">{errors.agreeToTerms}</p>}
