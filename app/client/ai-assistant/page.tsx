@@ -8,7 +8,8 @@ import { ScrollArea } from "@/components/ui/scroll-area"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Send, Mic, Volume2, Loader2 } from "lucide-react"
 import { DashboardLayout } from "@/components/dashboard-layout"
-import { useChat } from "ai/react" // Using Vercel AI SDK for chat
+import { useChat } from "@ai-sdk/react"
+import { toast } from "@/hooks/use-toast"
 
 interface Message {
   id: string
@@ -19,7 +20,9 @@ interface Message {
 
 export default function ClientAIAssistantPage() {
   const { messages, input, handleInputChange, handleSubmit, isLoading, append } = useChat({
-    api: "/api/chat", // This would be your API route for AI chat
+    api: "/api/chat",
+    onError: (error) =>
+      toast({ title: "The assistant could not reply", description: error.message, variant: "destructive" }),
   })
   const [isListening, setIsListening] = useState(false)
   const [isSpeaking, setIsSpeaking] = useState(false)

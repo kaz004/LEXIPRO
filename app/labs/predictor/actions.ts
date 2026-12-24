@@ -39,7 +39,6 @@ export async function predictCaseOutcome(
       prompt: prompt,
       temperature: 0.6,
       maxTokens: 800,
-      response_format: { type: "json_object" },
     })
 
     const parsedResponse = JSON.parse(text)

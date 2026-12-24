@@ -36,10 +36,10 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const login = async (email: string, password: string, userType: "client" | "lawyer"): Promise<boolean> => {
     setIsLoading(true)
 
-    // Simulate API call
+    // Demo sign-in: there is no server, so any email and password are accepted and
+    // a placeholder profile is stored in localStorage. Replace this before real use.
     await new Promise((resolve) => setTimeout(resolve, 1000))
 
-    // Mock authentication - in real app, this would be an API call
     if (email && password) {
       const mockUser: User = {
         id: "1",
