@@ -16,7 +16,7 @@ export default function Loading() {
         </div>
 
         {/* Content Skeleton */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-red-500/30 backdrop-blur-xl">
+        <Card className="bg-[#151b29] border-red-500/30">
           <CardContent className="p-12 text-center">
             <Skeleton className="w-16 h-16 mx-auto mb-4 bg-gray-800" />
             <Skeleton className="h-6 w-48 mx-auto mb-2 bg-gray-800" />

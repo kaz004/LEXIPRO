@@ -196,7 +196,7 @@ export default function LawyerDashboardPage() {
         {/* Header */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Dashboard</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Dashboard</h1>
             <p className="text-gray-400">Welcome back, Advocate Sarah Johnson</p>
           </div>
           <div className="flex gap-3">
@@ -207,7 +207,7 @@ export default function LawyerDashboardPage() {
               <Calendar className="w-4 h-4 mr-2" />
               Schedule
             </Button>
-            <Button className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold">
+            <Button className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold">
               <MessageSquare className="w-4 h-4 mr-2" />
               New Consultation
             </Button>
@@ -217,7 +217,7 @@ export default function LawyerDashboardPage() {
         {/* Key Metrics */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }}>
-            <Card className="bg-gradient-to-br from-green-900/20 to-green-800/20 border-green-500/20">
+            <Card className="bg-[#151b29] border-green-500/20">
               <CardContent className="p-6">
                 <div className="flex items-center justify-between">
                   <div>
@@ -237,7 +237,7 @@ export default function LawyerDashboardPage() {
           </motion.div>
 
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }}>
-            <Card className="bg-gradient-to-br from-blue-900/20 to-blue-800/20 border-blue-500/20">
+            <Card className="bg-[#151b29] border-blue-500/20">
               <CardContent className="p-6">
                 <div className="flex items-center justify-between">
                   <div>
@@ -256,18 +256,18 @@ export default function LawyerDashboardPage() {
           </motion.div>
 
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3 }}>
-            <Card className="bg-gradient-to-br from-purple-900/20 to-purple-800/20 border-purple-500/20">
+            <Card className="bg-[#151b29] border-white/10">
               <CardContent className="p-6">
                 <div className="flex items-center justify-between">
                   <div>
-                    <p className="text-purple-400 text-sm font-medium">Total Clients</p>
+                    <p className="text-[#FCD34D] text-sm font-medium">Total Clients</p>
                     <p className="text-2xl font-bold text-white">156</p>
-                    <p className="text-purple-400 text-xs flex items-center mt-1">
+                    <p className="text-[#FCD34D] text-xs flex items-center mt-1">
                       <Users className="w-3 h-3 mr-1" />8 new this month
                     </p>
                   </div>
-                  <div className="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center">
-                    <Users className="w-6 h-6 text-purple-400" />
+                  <div className="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center">
+                    <Users className="w-6 h-6 text-[#FCD34D]" />
                   </div>
                 </div>
               </CardContent>
@@ -275,7 +275,7 @@ export default function LawyerDashboardPage() {
           </motion.div>
 
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.4 }}>
-            <Card className="bg-gradient-to-br from-yellow-900/20 to-yellow-800/20 border-yellow-500/20">
+            <Card className="bg-[#151b29] border-yellow-500/20">
               <CardContent className="p-6">
                 <div className="flex items-center justify-between">
                   <div>
@@ -298,7 +298,7 @@ export default function LawyerDashboardPage() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* Recent Cases */}
           <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.5 }}>
-            <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30">
+            <Card className="bg-[#151b29] border-[#FCD34D]/30">
               <CardHeader>
                 <div className="flex items-center justify-between">
                   <CardTitle className="text-white">Recent Cases</CardTitle>
@@ -341,7 +341,7 @@ export default function LawyerDashboardPage() {
 
           {/* Upcoming Appointments */}
           <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.6 }}>
-            <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30">
+            <Card className="bg-[#151b29] border-[#FCD34D]/30">
               <CardHeader>
                 <div className="flex items-center justify-between">
                   <CardTitle className="text-white">Today's Schedule</CardTitle>
@@ -399,7 +399,7 @@ export default function LawyerDashboardPage() {
 
         {/* Recent Activity */}
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.7 }}>
-          <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30">
+          <Card className="bg-[#151b29] border-[#FCD34D]/30">
             <CardHeader>
               <CardTitle className="text-white">Recent Activity</CardTitle>
               <CardDescription className="text-gray-400">Your latest actions and updates</CardDescription>

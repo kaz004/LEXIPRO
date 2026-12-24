@@ -16,7 +16,7 @@ export default function ClientMessagesLoading() {
           </div>
         </div>
 
-        <Card className="bg-white/5 backdrop-blur-sm border-white/10 flex flex-col lg:flex-row h-[80vh]">
+        <Card className="bg-white/5 border-white/10 flex flex-col lg:flex-row h-[80vh]">
           {/* Conversation List Skeleton */}
           <div className="w-full lg:w-1/3 border-r border-white/10 p-4 flex flex-col">
             <div className="relative mb-4">

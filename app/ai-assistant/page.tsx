@@ -51,7 +51,7 @@ export default function AIAssistantPage() {
   return (
     <DashboardLayout>
       <div className="flex flex-col h-full">
-        <Card className="flex-1 flex flex-col bg-white/5 backdrop-blur-sm border-white/10">
+        <Card className="flex-1 flex flex-col bg-white/5 border-white/10">
           <CardHeader className="border-b border-white/10">
             <CardTitle className="text-white">Lexi AI Assistant</CardTitle>
           </CardHeader>
@@ -68,7 +68,6 @@ export default function AIAssistantPage() {
                   <div key={m.id} className={`flex gap-3 ${m.role === "user" ? "justify-end" : "justify-start"}`}>
                     {m.role === "assistant" && (
                       <Avatar className="h-8 w-8">
-                        <AvatarImage src="/placeholder-logo.png" alt="Lexi AI" />
                         <AvatarFallback>AI</AvatarFallback>
                       </Avatar>
                     )}
@@ -95,7 +94,6 @@ export default function AIAssistantPage() {
                     </div>
                     {m.role === "user" && (
                       <Avatar className="h-8 w-8">
-                        <AvatarImage src="/placeholder-user.jpg" alt="User" />
                         <AvatarFallback>YOU</AvatarFallback>
                       </Avatar>
                     )}
@@ -116,7 +114,7 @@ export default function AIAssistantPage() {
                 variant="ghost"
                 size="icon"
                 onClick={handleVoiceInput}
-                className={`text-gray-400 hover:text-white ${isListening ? "text-red-500 animate-pulse" : ""}`}
+                className={`text-gray-400 hover:text-white ${isListening ? "text-red-500" : ""}`}
                 aria-label="Voice input"
               >
                 <Mic className="h-5 w-5" />

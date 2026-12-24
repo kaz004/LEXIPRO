@@ -59,7 +59,7 @@ export default function LoginPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-950 via-gray-900 to-black flex items-center justify-center p-4">
+    <div className="min-h-screen bg-[#0B0F19] flex items-center justify-center p-4">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -68,11 +68,11 @@ export default function LoginPage() {
       >
         <div className="text-center mb-8">
           <Link href="/" className="inline-flex items-center gap-3 mb-4">
-            <div className="w-12 h-12 bg-gradient-to-r from-[#FCD34D] to-yellow-600 rounded-xl flex items-center justify-center shadow-lg">
+            <div className="w-12 h-12 bg-[#FCD34D] rounded-xl flex items-center justify-center shadow-lg">
               <Scale className="w-7 h-7 text-black" />
             </div>
             <div className="flex flex-col">
-              <span className="text-2xl font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
+              <span className="text-2xl font-bold text-[#f1eee6]">
                 LexiPro
               </span>
               <span className="text-xs text-[#FCD34D] font-medium -mt-1">Legal OS</span>
@@ -80,7 +80,7 @@ export default function LoginPage() {
           </Link>
         </div>
 
-        <Card className="bg-gray-900/50 border-[#FCD34D]/20 backdrop-blur-xl">
+        <Card className="bg-gray-900/50 border-[#FCD34D]/20">
           <CardHeader className="text-center">
             <CardTitle className="text-2xl font-bold text-white">Welcome Back</CardTitle>
             <CardDescription className="text-gray-400">Sign in to your LexiPro account</CardDescription>
@@ -145,7 +145,7 @@ export default function LoginPage() {
 
               <Button
                 type="submit"
-                className="w-full bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+                className="w-full bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
                 disabled={isLoading}
               >
                 {isLoading ? "Signing in..." : "Sign In"}

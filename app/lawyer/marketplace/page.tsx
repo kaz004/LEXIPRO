@@ -155,7 +155,7 @@ export default function LawyerMarketplacePage() {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, delay: index * 0.1 }}
     >
-      <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl hover:border-[#FCD34D]/60 transition-all duration-300 shadow-2xl">
+      <Card className="bg-[#151b29] border-[#FCD34D]/30 hover:border-[#FCD34D]/60 transition-colors duration-300 shadow-2xl">
         <CardContent className="p-8">
           <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
             <div className="flex-1">
@@ -201,7 +201,7 @@ export default function LawyerMarketplacePage() {
 
               <div className="flex items-center justify-end">
                 <Button
-                  className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+                  className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
                   asChild
                 >
                   <Link href={`/lawyer/case/${case_item.id}/bid`}>
@@ -223,13 +223,13 @@ export default function LawyerMarketplacePage() {
         {/* Header */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Case Marketplace</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Case Marketplace</h1>
             <p className="text-gray-400">Browse and bid on new legal cases</p>
           </div>
         </div>
 
         {/* Filters Section */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl">
+        <Card className="bg-[#151b29] border-[#FCD34D]/30">
           <CardContent className="p-6">
             <div className="flex flex-col lg:flex-row gap-4">
               <div className="flex-1">
@@ -239,17 +239,17 @@ export default function LawyerMarketplacePage() {
                     placeholder="Search cases by title, description, or category..."
                     value={searchTerm}
                     onChange={(e) => setSearchTerm(e.target.value)}
-                    className="pl-12 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white placeholder:text-gray-400 backdrop-blur-sm"
+                    className="pl-12 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white placeholder:text-gray-400"
                   />
                 </div>
               </div>
 
               <Select value={selectedCategory} onValueChange={setSelectedCategory}>
-                <SelectTrigger className="w-full lg:w-64 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white backdrop-blur-sm">
+                <SelectTrigger className="w-full lg:w-64 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white">
                   <Filter className="w-4 h-4 mr-2" />
                   <SelectValue placeholder="Category" />
                 </SelectTrigger>
-                <SelectContent className="bg-gray-800 border-[#FCD34D]/20 backdrop-blur-xl">
+                <SelectContent className="bg-gray-800 border-[#FCD34D]/20">
                   <SelectItem value="all">All Categories</SelectItem>
                   {categories.map((cat) => (
                     <SelectItem key={cat} value={cat}>
@@ -260,11 +260,11 @@ export default function LawyerMarketplacePage() {
               </Select>
 
               <Select value={selectedLocation} onValueChange={setSelectedLocation}>
-                <SelectTrigger className="w-full lg:w-64 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white backdrop-blur-sm">
+                <SelectTrigger className="w-full lg:w-64 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white">
                   <MapPin className="w-4 h-4 mr-2" />
                   <SelectValue placeholder="Location" />
                 </SelectTrigger>
-                <SelectContent className="bg-gray-800 border-[#FCD34D]/20 backdrop-blur-xl">
+                <SelectContent className="bg-gray-800 border-[#FCD34D]/20">
                   <SelectItem value="all">All Locations</SelectItem>
                   {locations.map((location) => (
                     <SelectItem key={location} value={location}>
@@ -275,11 +275,11 @@ export default function LawyerMarketplacePage() {
               </Select>
 
               <Select value={sortBy} onValueChange={setSortBy}>
-                <SelectTrigger className="w-full lg:w-48 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white backdrop-blur-sm">
+                <SelectTrigger className="w-full lg:w-48 h-12 bg-gray-800/50 border-[#FCD34D]/20 text-white">
                   <SortAsc className="w-4 h-4 mr-2" />
                   <SelectValue placeholder="Sort by" />
                 </SelectTrigger>
-                <SelectContent className="bg-gray-800 border-[#FCD34D]/20 backdrop-blur-xl">
+                <SelectContent className="bg-gray-800 border-[#FCD34D]/20">
                   <SelectItem value="postedDate">Newest First</SelectItem>
                   <SelectItem value="budgetHigh">Highest Budget</SelectItem>
                   <SelectItem value="bidsLow">Fewest Bids</SelectItem>
@@ -292,7 +292,7 @@ export default function LawyerMarketplacePage() {
         {/* Cases List */}
         <div className="space-y-8">
           {filteredCases.length === 0 ? (
-            <Card className="bg-gradient-to-br from-gray-900/50 to-black/50 border-[#FCD34D]/20 backdrop-blur-sm">
+            <Card className="bg-[#151b29] border-[#FCD34D]/20">
               <CardContent className="p-12 text-center">
                 <Briefcase className="w-16 h-16 text-gray-400 mx-auto mb-4" />
                 <h3 className="text-xl font-semibold text-white mb-2">No Open Cases Found</h3>
@@ -305,7 +305,7 @@ export default function LawyerMarketplacePage() {
                     setSelectedCategory("all")
                     setSelectedLocation("all")
                   }}
-                  className="bg-gradient-to-r from-[#FCD34D] to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+                  className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
                 >
                   Clear Filters
                 </Button>

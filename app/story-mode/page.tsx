@@ -108,21 +108,21 @@ export default function StoryModePage() {
       <div className="space-y-8">
         {/* Header */}
         <div className="flex items-center gap-4">
-          <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl flex items-center justify-center">
+          <div className="w-12 h-12 bg-[#1c2333] rounded-xl flex items-center justify-center">
             <BookOpen className="w-6 h-6 text-white" />
           </div>
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">AI Story Mode</h1>
-            <p className="text-gray-400">Unleash your creativity with AI-powered storytelling</p>
+            <h1 className="font-serif text-4xl text-white mb-2">AI Story Mode</h1>
+            <p className="text-gray-400">Unleash your creativity by telling the case as a story</p>
           </div>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {/* Story Display */}
-          <Card className="lg:col-span-2 bg-white/5 backdrop-blur-sm border-white/10 flex flex-col h-[70vh]">
+          <Card className="lg:col-span-2 bg-white/5 border-white/10 flex flex-col h-[70vh]">
             <CardHeader className="border-b border-white/10">
               <CardTitle className="text-white flex items-center gap-2">
-                <Sparkles className="w-5 h-5 text-purple-400" />
+                <Sparkles className="w-5 h-5 text-[#FCD34D]" />
                 Your Story
               </CardTitle>
             </CardHeader>
@@ -135,19 +135,19 @@ export default function StoryModePage() {
                       className={`flex items-start gap-3 ${segment.role === "user" ? "justify-end" : "justify-start"}`}
                     >
                       {segment.role === "ai" && (
-                        <div className="w-8 h-8 flex-shrink-0 rounded-full bg-purple-600 flex items-center justify-center text-white text-xs font-bold">
+                        <div className="w-8 h-8 flex-shrink-0 rounded-full bg-[#262f43] flex items-center justify-center text-white text-xs font-bold">
                           AI
                         </div>
                       )}
                       <div
                         className={`max-w-[70%] p-4 rounded-lg ${
                           segment.role === "user"
-                            ? "bg-purple-600 text-white rounded-br-none"
+                            ? "bg-[#262f43] text-white rounded-br-none"
                             : "bg-gray-800 text-gray-200 rounded-bl-none"
                         }`}
                       >
                         <p className="text-sm">{segment.content}</p>
-                        <span className="block text-xs text-gray-400 mt-1">
+                        <span className="block text-xs text-gray-400 mt-1" suppressHydrationWarning>
                           {segment.timestamp.toLocaleTimeString()}
                         </span>
                       </div>
@@ -160,7 +160,7 @@ export default function StoryModePage() {
                   ))}
                   {isGenerating && (
                     <div className="flex items-start gap-3 justify-start">
-                      <div className="w-8 h-8 flex-shrink-0 rounded-full bg-purple-600 flex items-center justify-center text-white text-xs font-bold">
+                      <div className="w-8 h-8 flex-shrink-0 rounded-full bg-[#262f43] flex items-center justify-center text-white text-xs font-bold">
                         AI
                       </div>
                       <div className="max-w-[70%] p-4 rounded-lg bg-gray-800 text-gray-200 rounded-bl-none">
@@ -192,7 +192,7 @@ export default function StoryModePage() {
                 <Button
                   onClick={handleGenerateStory}
                   disabled={inputPrompt.trim() === "" || isGenerating}
-                  className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white font-semibold"
+                  className="bg-[#1c2333] hover:bg-[#262f43] text-white font-semibold"
                 >
                   <Send className="w-5 h-5" />
                   <span className="sr-only">Generate</span>
@@ -203,7 +203,7 @@ export default function StoryModePage() {
 
           {/* Quick Prompts */}
           <div className="space-y-8">
-            <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+            <Card className="bg-white/5 border-white/10">
               <CardHeader>
                 <CardTitle className="text-white flex items-center gap-2">
                   <Lightbulb className="w-5 h-5 text-yellow-400" />
@@ -224,10 +224,10 @@ export default function StoryModePage() {
               </CardContent>
             </Card>
 
-            <Card className="bg-gradient-to-br from-purple-500/10 to-pink-500/10 backdrop-blur-sm border-purple-500/20">
+            <Card className="bg-[#151b29] border-white/10">
               <CardHeader>
                 <CardTitle className="text-white flex items-center gap-2">
-                  <MessageSquare className="w-5 h-5 text-purple-400" />
+                  <MessageSquare className="w-5 h-5 text-[#FCD34D]" />
                   How it Works
                 </CardTitle>
               </CardHeader>

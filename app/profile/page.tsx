@@ -102,7 +102,7 @@ export default function ProfilePage() {
       label: "Years Experience",
       value: "15+",
       icon: Clock,
-      color: "text-purple-400",
+      color: "text-[#FCD34D]",
     },
   ]
 
@@ -141,12 +141,12 @@ export default function ProfilePage() {
         {/* Header */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">Profile</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">Profile</h1>
             <p className="text-gray-400">Manage your professional profile and information</p>
           </div>
           <Button
             onClick={() => (isEditing ? handleSave() : setIsEditing(true))}
-            className="bg-gradient-to-r from-yellow-400 to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold"
+            className="bg-[#FCD34D] hover:bg-[#f0c233] text-black font-semibold"
           >
             <Edit className="w-4 h-4 mr-2" />
             {isEditing ? "Save Changes" : "Edit Profile"}
@@ -154,12 +154,11 @@ export default function ProfilePage() {
         </div>
 
         {/* Profile Header Card */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+        <Card className="bg-[#151b29] border-yellow-400/20">
           <CardContent className="p-8">
             <div className="flex flex-col md:flex-row items-start md:items-center gap-6">
               <div className="relative">
                 <Avatar className="w-32 h-32">
-                  <AvatarImage src="/placeholder.svg?height=128&width=128" />
                   <AvatarFallback className="bg-yellow-400 text-black text-3xl font-bold">
                     {profile.firstName[0]}
                     {profile.lastName[0]}
@@ -221,14 +220,14 @@ export default function ProfilePage() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
             >
-              <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+              <Card className="bg-[#151b29] border-yellow-400/20">
                 <CardContent className="p-6">
                   <div className="flex items-center justify-between">
                     <div>
                       <p className="text-gray-400 text-sm font-medium">{stat.label}</p>
                       <p className="text-2xl font-bold text-white mt-1">{stat.value}</p>
                     </div>
-                    <div className={`p-3 rounded-xl bg-gradient-to-r from-white/10 to-white/5 ${stat.color}`}>
+                    <div className={`p-3 rounded-xl bg-white/5 ${stat.color}`}>
                       <stat.icon className="w-6 h-6" />
                     </div>
                   </div>
@@ -259,7 +258,7 @@ export default function ProfilePage() {
 
           {/* Overview Tab */}
           <TabsContent value="overview" className="space-y-6">
-            <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+            <Card className="bg-[#151b29] border-yellow-400/20">
               <CardHeader>
                 <CardTitle className="text-white">Professional Bio</CardTitle>
                 <CardDescription className="text-gray-400">
@@ -279,7 +278,7 @@ export default function ProfilePage() {
               </CardContent>
             </Card>
 
-            <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+            <Card className="bg-[#151b29] border-yellow-400/20">
               <CardHeader>
                 <CardTitle className="text-white">Specializations</CardTitle>
                 <CardDescription className="text-gray-400">Areas of legal expertise and practice</CardDescription>
@@ -298,7 +297,7 @@ export default function ProfilePage() {
 
           {/* Experience Tab */}
           <TabsContent value="experience" className="space-y-6">
-            <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+            <Card className="bg-[#151b29] border-yellow-400/20">
               <CardHeader>
                 <CardTitle className="text-white flex items-center gap-2">
                   <Award className="w-5 h-5 text-yellow-400" />
@@ -325,7 +324,7 @@ export default function ProfilePage() {
               </CardContent>
             </Card>
 
-            <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+            <Card className="bg-[#151b29] border-yellow-400/20">
               <CardHeader>
                 <CardTitle className="text-white flex items-center gap-2">
                   <Star className="w-5 h-5 text-yellow-400" />
@@ -351,7 +350,7 @@ export default function ProfilePage() {
 
           {/* Education Tab */}
           <TabsContent value="education" className="space-y-6">
-            <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+            <Card className="bg-[#151b29] border-yellow-400/20">
               <CardHeader>
                 <CardTitle className="text-white flex items-center gap-2">
                   <GraduationCap className="w-5 h-5 text-yellow-400" />
@@ -380,7 +379,7 @@ export default function ProfilePage() {
 
           {/* Activity Tab */}
           <TabsContent value="activity" className="space-y-6">
-            <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-yellow-400/20">
+            <Card className="bg-[#151b29] border-yellow-400/20">
               <CardHeader>
                 <CardTitle className="text-white flex items-center gap-2">
                   <Clock className="w-5 h-5 text-yellow-400" />

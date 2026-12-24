@@ -16,7 +16,7 @@ export default function LawyerCaseBidLoading() {
         </div>
 
         {/* Case Details Card Skeleton */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-[#FCD34D]/30 backdrop-blur-xl">
+        <Card className="bg-[#151b29] border-[#FCD34D]/30">
           <CardHeader>
             <Skeleton className="h-8 w-3/4 mb-2" />
             <div className="flex items-center gap-4">
@@ -36,7 +36,7 @@ export default function LawyerCaseBidLoading() {
         </Card>
 
         {/* Submit Bid Form Skeleton */}
-        <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+        <Card className="bg-white/5 border-white/10">
           <CardHeader>
             <Skeleton className="h-6 w-48 mb-2" />
             <Skeleton className="h-4 w-64" />

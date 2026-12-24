@@ -123,17 +123,17 @@ export default function LawyerCasesPage() {
       <div className="space-y-8">
         {/* Header */}
         <div className="flex items-center gap-4">
-          <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl flex items-center justify-center">
+          <div className="w-12 h-12 bg-[#1c2333] rounded-xl flex items-center justify-center">
             <Briefcase className="w-6 h-6 text-white" />
           </div>
           <div>
-            <h1 className="text-3xl font-bold text-white mb-2">My Cases</h1>
+            <h1 className="font-serif text-4xl text-white mb-2">My Cases</h1>
             <p className="text-gray-400">Manage all your active and past legal cases</p>
           </div>
         </div>
 
         {/* Filters Section */}
-        <Card className="bg-gradient-to-br from-gray-900/80 to-black/80 border-purple-500/30 backdrop-blur-xl">
+        <Card className="bg-[#151b29] border-white/10">
           <CardContent className="p-6">
             <div className="flex flex-col lg:flex-row gap-4">
               <div className="flex-1">
@@ -143,17 +143,17 @@ export default function LawyerCasesPage() {
                     placeholder="Search cases by title, client, or category..."
                     value={searchTerm}
                     onChange={(e) => setSearchTerm(e.target.value)}
-                    className="pl-12 h-12 bg-gray-800/50 border-purple-500/20 text-white placeholder:text-gray-400 backdrop-blur-sm"
+                    className="pl-12 h-12 bg-gray-800/50 border-white/10 text-white placeholder:text-gray-400"
                   />
                 </div>
               </div>
 
               <Select value={selectedStatus} onValueChange={setSelectedStatus}>
-                <SelectTrigger className="w-full lg:w-48 h-12 bg-gray-800/50 border-purple-500/20 text-white backdrop-blur-sm">
+                <SelectTrigger className="w-full lg:w-48 h-12 bg-gray-800/50 border-white/10 text-white">
                   <Filter className="w-4 h-4 mr-2" />
                   <SelectValue placeholder="Status" />
                 </SelectTrigger>
-                <SelectContent className="bg-gray-800 border-purple-500/20 backdrop-blur-xl">
+                <SelectContent className="bg-gray-800 border-white/10">
                   <SelectItem value="all">All Statuses</SelectItem>
                   <SelectItem value="open">Open</SelectItem>
                   <SelectItem value="in-progress">In Progress</SelectItem>
@@ -163,11 +163,11 @@ export default function LawyerCasesPage() {
               </Select>
 
               <Select value={selectedCategory} onValueChange={setSelectedCategory}>
-                <SelectTrigger className="w-full lg:w-64 h-12 bg-gray-800/50 border-purple-500/20 text-white backdrop-blur-sm">
+                <SelectTrigger className="w-full lg:w-64 h-12 bg-gray-800/50 border-white/10 text-white">
                   <Filter className="w-4 h-4 mr-2" />
                   <SelectValue placeholder="Category" />
                 </SelectTrigger>
-                <SelectContent className="bg-gray-800 border-purple-500/20 backdrop-blur-xl">
+                <SelectContent className="bg-gray-800 border-white/10">
                   <SelectItem value="all">All Categories</SelectItem>
                   {categories.map((cat) => (
                     <SelectItem key={cat} value={cat}>
@@ -178,11 +178,11 @@ export default function LawyerCasesPage() {
               </Select>
 
               <Select value={sortBy} onValueChange={setSortBy}>
-                <SelectTrigger className="w-full lg:w-48 h-12 bg-gray-800/50 border-purple-500/20 text-white backdrop-blur-sm">
+                <SelectTrigger className="w-full lg:w-48 h-12 bg-gray-800/50 border-white/10 text-white">
                   <SortAsc className="w-4 h-4 mr-2" />
                   <SelectValue placeholder="Sort by" />
                 </SelectTrigger>
-                <SelectContent className="bg-gray-800 border-purple-500/20 backdrop-blur-xl">
+                <SelectContent className="bg-gray-800 border-white/10">
                   <SelectItem value="lastUpdate">Last Updated</SelectItem>
                   <SelectItem value="feeHigh">Fee (High to Low)</SelectItem>
                   <SelectItem value="feeLow">Fee (Low to High)</SelectItem>
@@ -193,7 +193,7 @@ export default function LawyerCasesPage() {
         </Card>
 
         {/* Cases Table */}
-        <Card className="bg-white/5 backdrop-blur-sm border-white/10">
+        <Card className="bg-white/5 border-white/10">
           <CardContent className="p-0">
             <Table>
               <TableHeader>
@@ -228,9 +228,9 @@ export default function LawyerCasesPage() {
                         ₹{case_item.fee.toLocaleString()}
                       </TableCell>
                       <TableCell>
-                        <Button variant="ghost" size="sm" asChild className="text-purple-400 hover:text-purple-300">
-                          <Link href={`/lawyer/cases/${case_item.id}`}>
-                            View <ArrowRight className="w-4 h-4 ml-1" />
+                        <Button variant="ghost" size="sm" asChild className="text-[#FCD34D] hover:text-[#FCD34D]">
+                          <Link href="/lawyer/messages">
+                            Message
                           </Link>
                         </Button>
                       </TableCell>
