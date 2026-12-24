@@ -228,7 +228,7 @@ export default function ClientDashboardPage() {
                 Upcoming Appointments
               </CardTitle>
               <Button variant="ghost" size="sm" asChild>
-                <Link href="/client/appointments" className="text-gray-400 hover:text-white">
+                <Link href="/appointments" className="text-gray-400 hover:text-white">
                   View All <ArrowRight className="w-4 h-4 ml-1" />
                 </Link>
               </Button>
