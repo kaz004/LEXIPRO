@@ -497,7 +497,7 @@ export default function CasesPage() {
                               <span className="capitalize">{case_item.status.replace("-", " ")}</span>
                             </div>
                           </Badge>
-                          <Badge className={getPriorityColor(case_item.priority)}>{case_item.priority}</Badge>
+                          <Badge className={getPriorityColor(case_item.priority ?? "medium")}>{case_item.priority ?? "medium"}</Badge>
                         </div>
                       </div>
 
@@ -513,7 +513,7 @@ export default function CasesPage() {
                         <div className="flex items-center justify-between text-sm">
                           <div className="flex items-center space-x-1 text-gray-400">
                             <Calendar className="w-4 h-4" />
-                            <span>Due: {formatDate(case_item.dueDate)}</span>
+                            <span>Due: {case_item.dueDate ? formatDate(case_item.dueDate) : "not set"}</span>
                           </div>
                         </div>
                       </div>
@@ -523,8 +523,8 @@ export default function CasesPage() {
                       )}
 
                       <div className="flex items-center justify-between text-xs text-gray-500 mb-4">
-                        <span>Created: {formatDate(case_item.createdAt)}</span>
-                        <span>Updated: {formatDate(case_item.updatedAt)}</span>
+                        <span>Created: {case_item.createdAt ? formatDate(case_item.createdAt) : "—"}</span>
+                        <span>Updated: {case_item.updatedAt ? formatDate(case_item.updatedAt) : "—"}</span>
                       </div>
 
                       <div className="flex space-x-2">

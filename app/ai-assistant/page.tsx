@@ -8,7 +8,7 @@ import { ScrollArea } from "@/components/ui/scroll-area"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Send, Mic, Volume2, Loader2 } from "lucide-react"
 import { DashboardLayout } from "@/components/dashboard-layout"
-import { useChat } from "ai/react" // Using Vercel AI SDK for chat
+import { useChat } from "@ai-sdk/react"
 
 export default function AIAssistantPage() {
   const { messages, input, handleInputChange, handleSubmit, isLoading, append } = useChat({

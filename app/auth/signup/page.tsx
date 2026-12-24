@@ -31,7 +31,7 @@ import Link from "next/link"
 import { useRouter, useSearchParams } from "next/navigation"
 
 interface SignupFormData {
-  userType: "client" | "lawyer" | ""
+  userType: "client" | "lawyer" | "" // "" until the visitor picks a role
   firstName: string
   lastName: string
   email: string
@@ -288,9 +288,9 @@ export default function SignupPage() {
                 transition={{ duration: 0.5 }}
                 className="space-y-6"
               >
-                {!formData.userType && (
-                  <div className="space-y-4">
-                    <Label className="text-white font-medium text-lg">I am a...</Label>
+                {/* Always shown on this step, so the chosen role stays visible and can be changed. */}
+                <div className="space-y-4">
+                  <Label className="text-white font-medium text-lg">I am a...</Label>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       <Card
                         className={`cursor-pointer transition-all duration-300 ${
@@ -322,9 +322,8 @@ export default function SignupPage() {
                         </CardContent>
                       </Card>
                     </div>
-                    {errors.userType && <p className="text-red-400 text-sm">{errors.userType}</p>}
-                  </div>
-                )}
+                  {errors.userType && <p className="text-red-400 text-sm">{errors.userType}</p>}
+                </div>
 
                 {formData.userType && (
                   <>

@@ -16,7 +16,7 @@ interface Case {
   id: string
   title: string
   client: string
-  status: "open" | "in-progress" | "closed" | "on-hold"
+  status: "open" | "in-progress" | "completed" | "closed" | "on-hold"
   category: string
   lastUpdate: Date
   fee: number

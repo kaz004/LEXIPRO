@@ -7,9 +7,8 @@ import { Providers } from "@/components/providers"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "LexiPro - AI-Powered Legal OS",
-  description: "Revolutionary legal platform powered by AI",
-    generator: 'v0.dev'
+  title: "LexiPro — legal workspace demo",
+  description: "A demo legal workspace for lawyers and clients: cases, documents, appointments and an AI assistant."
 }
 
 export default function RootLayout({

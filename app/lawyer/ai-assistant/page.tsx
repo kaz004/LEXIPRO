@@ -9,7 +9,7 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Send, Bot, FileText, Search, Scale, Lightbulb, Mic, Volume2, Loader2 } from "lucide-react"
 import { useAuth } from "@/lib/auth-context"
 import { DashboardLayout } from "@/components/dashboard-layout"
-import { useChat } from "ai/react" // Using Vercel AI SDK for chat
+import { useChat } from "@ai-sdk/react"
 
 interface Message {
   id: string

@@ -231,7 +231,7 @@ export default function AppointmentsPage() {
   const totalAppointments = appointments.length
   const scheduledAppointments = appointments.filter((a) => a.status === "scheduled").length
   const confirmedAppointments = appointments.filter((a) => a.status === "confirmed").length
-  const totalRevenue = appointments.filter((a) => a.status === "completed").reduce((sum, apt) => sum + apt.price, 0)
+  const totalRevenue = appointments.filter((a) => a.status === "completed").reduce((sum, apt) => sum + (apt.price ?? 0), 0)
 
   return (
     <DashboardLayout>
@@ -499,7 +499,7 @@ export default function AppointmentsPage() {
                         </div>
                         <div>
                           <p className="text-gray-400 text-sm">Fee</p>
-                          <p className="text-white font-medium">{formatCurrency(appointment.price)}</p>
+                          <p className="text-white font-medium">{appointment.price === undefined ? "—" : formatCurrency(appointment.price)}</p>
                         </div>
                       </div>
 

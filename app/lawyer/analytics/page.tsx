@@ -5,7 +5,7 @@ import { CardDescription } from "@/components/ui/card"
 import { useState } from "react"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
-import { BarChart, LineChart, DonutChart } from "@tremor/react" // Assuming Tremor is available or similar chart components
+import { BarChart, DonutChart, LineChart } from "@/components/charts"
 import { DollarSign, Users, Briefcase, Star } from "lucide-react"
 import { DashboardLayout } from "@/components/dashboard-layout"
 
